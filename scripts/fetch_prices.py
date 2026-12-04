@@ -98,6 +98,7 @@ def main():
         item, errs = fetch_one(sym, prices.get(sym["id"]))
         if item:
             item["name"] = sym["name"]
+            item["kind"] = sym["kind"]
             prices[sym["id"]] = item
             ok += 1
             print("OK  ", sym["id"], item["price"], item["asof"], item["source"])

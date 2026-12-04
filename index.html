@@ -742,7 +742,9 @@ function curAssets(){
   else if(x.t==="buy"){add(x.acct||main,-x.a);if(!x.hid&&x.to)add(x.to,x.a)}});
  const hl=holdLive(),cov={},bad={};Object.keys(hl).forEach(id=>{const v=hl[id],n=v.h.acct;if(!n||!(n in bal))return;if(v.val==null||v.noPx)bad[n]=1;else cov[n]=(cov[n]||0)+v.val});
  Object.keys(cov).forEach(n=>{if(!bad[n])bal[n]=cov[n]});
- return{date:l.date,main:main,items:l.items.map(i=>({name:i.name,type:i.type,amount:bal[i.name]}))}}
+ const nm=l.items.map(i=>i.name),ul=unlinkedVal(nm);
+ return{date:l.date,main:main,items:l.items.filter(i=>!(i.name==="투자 평가금액"&&ul===0)).map(i=>({name:i.name,type:i.type,amount:i.name==="투자 평가금액"?ul:bal[i.name]}))}}
+function unlinkedVal(names){const hl=holdLive();let t=0;Object.keys(hl).forEach(id=>{const v=hl[id];if(v.h.acct&&names.indexOf(v.h.acct)>=0)return;if(v.val!=null&&!v.noPx)t+=v.val});return Math.round(t)}
 function netPoints(view){
  const pts=assetKeys().map(k=>({d:k,v:astTotals(S.d.assets[k].items).net})),cu=curAssets();
  if(cu){const nv=astTotals(cu.items).net,t=todayStr(),last=pts[pts.length-1];if(last.d===t)last.v=nv;else if(nv!==last.v)pts.push({d:t,v:nv})}
@@ -954,7 +956,7 @@ const H={
  hdel(){const id=U.h.id,old=S.d.hold[id];del("hold",id);ovClose(null);snack("종목을 삭제했어요","되돌리기",()=>put("hold",id,old))},
  pxall:pxAll,pxsave:pxSave,
  himport(){const r=latestRep();if(!r)return;r.data.portfolio.holdings.forEach(h=>put("hold",uid(),{name:h.name,ticker:h.ticker,cur:h.currency==="USD"?"USD":"KRW",qty:h.qty,avg:h.avg_price,price:fin(h.price)?h.price:null,pat:todayStr()}));toast("종목을 가져왔어요.")},
- hsync(){const a=Math.round(holdCalc().tv);saveAssets(editedItems(it=>{const i=it.findIndex(x=>x.name==="투자 평가금액");if(i>=0)it[i].amount=a;else it.push({name:"투자 평가금액",type:"invest",amount:a})}));toast("자산의 '투자 평가금액'에 반영했어요.")},
+ hsync(){const cu=curAssets(),nm=cu?cu.items.map(i=>i.name):[],a=unlinkedVal(nm);saveAssets(editedItems(it=>{const i=it.findIndex(x=>x.name==="투자 평가금액");if(a>0){if(i>=0)it[i].amount=a;else it.push({name:"투자 평가금액",type:"invest",amount:a})}else if(i>=0)it.splice(i,1)}));toast(a>0?"계좌에 연결되지 않은 종목 "+won(a)+"을 자산에 반영했어요.":"종목이 이미 증권 계좌에 연결돼 있어 자산에 중복으로 더하지 않았어요.")},
  goalnew(){gSheet()},goaledit(el){gSheet(el.dataset.arg)},gsave:gSave,
  gdel(){const id=U.g.id;setCfg({goals:cfg().goals.filter(g=>g.id!==id)});ovClose(null);toast("삭제했어요.")},
  goalimport(){const r=latestRep();if(!r)return;const list=cfg().goals.slice();let n=0;r.data.liquidity.savings_goals.forEach(g=>{const p=parseGoal(g.name),i=list.findIndex(x=>x.name===p.base);const o={id:i>=0?list[i].id:uid(),name:p.base,target:g.target,current:g.current,deadline:p.dl};if(i>=0)list[i]=o;else list.push(o);n++});setCfg({goals:list});toast("목표 "+n+"개를 가져왔어요.")},

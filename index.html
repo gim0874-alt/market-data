@@ -625,7 +625,7 @@ function impGo(){
  let o;try{o=JSON.parse(U.imp.trim())}catch(e){toast("백업 글자가 올바르지 않아요.");return}
  if(!o||!o.d||typeof o.d!=="object"){toast("이 앱의 백업이 아니에요.");return}
  let n=0;["tx","assets","hold","reports","cfg"].forEach(c=>{const m=o.d[c];if(!m||typeof m!=="object")return;Object.keys(m).forEach(id=>{const v=m[id];if(!v||typeof v!=="object")return;if(c==="reports"&&(!v.data||validate(v.data).length))return;if(c==="assets"&&!(isDate(id)&&cleanItems(v.items).length))return;if(c==="tx"&&!(isDate(v.d)&&fin(v.a)))return;put(c,id,v);n++})});
- ovClose(null);toast(n+"개 항목을 불러왔어요.")}
+ ovClose(null);toast(n+"개 항목을 불러왔어요.");boot()}
 
 /* ================= 할 일 (내 것 + 클로드 제안) ================= */
 function todoCard(){

@@ -1,8 +1,13 @@
 {
-  "_note": "처음엔 3개로 시험합니다. 7종목은 확정되면 여기에만 추가하세요. kind: fx | us | kr",
+  "_note": "kind: fx | us | kr. 한국 종목은 기본 .KS(코스피), 코스닥이면 suffix .KQ",
   "symbols": [
-    {"id": "USDKRW", "kind": "fx",  "name": "원/달러 환율"},
-    {"id": "GOOGL",  "kind": "us",  "name": "알파벳 A (테스트용)"},
-    {"id": "069500", "kind": "kr",  "name": "KODEX 200 (테스트용)"}
+    {"id": "USDKRW", "kind": "fx", "name": "원/달러 환율"},
+    {"id": "RAM",  "kind": "us", "name": "Roundhill T-REX DRAM Daily 2X"},
+    {"id": "TSLA", "kind": "us", "name": "테슬라"},
+    {"id": "GOOG", "kind": "us", "name": "알파벳 C"},
+    {"id": "RDW",  "kind": "us", "name": "레드와이어"},
+    {"id": "IONQ", "kind": "us", "name": "아이온큐"},
+    {"id": "458730", "kind": "kr", "name": "TIGER 미국배당다우존스"},
+    {"id": "0190C0", "kind": "kr", "name": "RISE 현대차고정피지컬AI"}
   ]
 }

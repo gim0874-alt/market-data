@@ -1,129 +1,134 @@
 {
- "updated_at": "2026-12-04T14:54:55Z",
+ "updated_at": "2026-12-04T22:21:38Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-04T14:54Z",
+   "fetched": "2026-12-04T22:21Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-04T14:54Z",
+   "fetched": "2026-12-04T22:21Z",
    "news": [
     {
-     "title": "Tesla shareholders are still waiting for answers about a SpaceX merger",
-     "link": "https://finance.yahoo.com/video/tesla-shareholders-are-still-waiting-for-answers-about-a-spacex-merger-145030591.html?.tsrc=rss",
-     "published": "2026-12-04T14:50+00:00"
+     "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
+     "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
+     "published": "2026-12-04T21:57+00:00"
     },
     {
-     "title": "Robotics and Smart Machines Market to Reach $92.49 Billion by 2030 as Industrial Automation Accelerates - Capitalize on Revenue Surge with Tesla, ABB, FANUC and Figure AI",
-     "link": "https://finance.yahoo.com/technology/articles/robotics-smart-machines-market-reach-143900372.html?.tsrc=rss",
-     "published": "2026-12-04T14:39+00:00"
+     "title": "Tesla’s Annual Meeting Proved It Needs a SpaceX Bailout",
+     "link": "https://finance.yahoo.com/m/62c43eb0-4b14-34a7-9dd3-4ea16d351151/tesla%E2%80%99s-annual-meeting-proved.html?.tsrc=rss",
+     "published": "2026-12-04T21:25+00:00"
     },
     {
-     "title": "Elon Musk Just Said This Product Could Make Up 80% of Tesla’s Revenue",
-     "link": "https://www.fool.com/investing/2026/12/04/elon-musk-just-said-this-product-could-make-up-80-of-tesla-s-revenue/?.tsrc=rss",
-     "published": "2026-12-04T14:28+00:00"
+     "title": "Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-could-command-211900676.html?.tsrc=rss",
+     "published": "2026-12-04T21:19+00:00"
     },
     {
-     "title": "Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro",
-     "link": "https://finance.yahoo.com/markets/options/articles/kraken-launches-u-regulated-single-142445937.html?.tsrc=rss",
-     "published": "2026-12-04T14:24+00:00"
+     "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
+     "link": "https://www.fool.com/investing/2026/12/04/tesla-s-robotaxi-bet-only-pays-off-if-these-things-are-true/?.tsrc=rss",
+     "published": "2026-12-04T21:14+00:00"
     },
     {
-     "title": "Tesla Receives Boost Ahead Of EU Vote After French Transport Minister Backs FSD – ‘These Technologies Can Help Make Our Roads Safer’",
-     "link": "https://stocktwits.com/news-articles/markets/equity/tesla-receives-boost-ahead-of-eu-vote-after-french-transport-minister-backs-fsd/cN54zBzR9sc?.tsrc=rss",
-     "published": "2026-12-04T14:09+00:00"
+     "title": "Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?",
+     "link": "https://www.fool.com/investing/2026/12/04/is-there-really-a-95-chance-tesla-and-spacex-merge-to-create-a-usd3-4-trillion-ai-giant/?.tsrc=rss",
+     "published": "2026-12-04T21:08+00:00"
     },
     {
-     "title": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
-     "link": "https://finance.yahoo.com/m/26f08cf3-9f7c-3b9d-a23c-6f87cbd6d3e0/tesla-readies-china-fsd.html?.tsrc=rss",
-     "published": "2026-12-04T14:04+00:00"
+     "title": "Elon Musk Floats Idea Of Cybertruck V2 Made With Optimus And Superintelligence: TSLA Stock Slips",
+     "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-floats-idea-of-cybertruck-v2-made-with-optimus-and-superintelligence-tsla-stock-slips/cN5IeH3R9sk?.tsrc=rss",
+     "published": "2026-12-04T20:46+00:00"
     },
     {
-     "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html?.tsrc=rss",
-     "published": "2026-12-04T13:58+00:00"
+     "title": "Elon Musk Is “99% Confident” Tesla’s Unsupervised Self-Driving Will Work Everywhere on Earth Next Year",
+     "link": "https://247wallst.com/investing/2026/12/04/elon-musk-is-99-confident-teslas-unsupervised-self-driving-will-work-everywhere-on-earth-next-year/?.tsrc=rss",
+     "published": "2026-12-04T20:42+00:00"
     },
     {
-     "title": "Is FLNC a Value Opportunity or Does Execution Risk Justify Caution?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/flnc-value-opportunity-does-execution-134100155.html?.tsrc=rss",
-     "published": "2026-12-04T13:41+00:00"
+     "title": "What Tesla Golden Cross Means for the Stock",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-golden-cross-means-stock-201408805.html?.tsrc=rss",
+     "published": "2026-12-04T20:14+00:00"
     },
     {
-     "title": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and the future of bitcoin",
-     "link": "https://finance.yahoo.com/technology/article/teslas-elon-musk-on-grimy-robotaxis-naps-behind-the-wheel-and-the-future-of-bitcoin-143622278.html?.tsrc=rss",
-     "published": "2026-12-04T13:39+00:00"
+     "title": "Morgan Stanley’s Andrew Percoco Just Upgraded Rivian on R2 Demand. Here’s What It Means for a 62-Year-Old With $100,000 in Rivian Stock",
+     "link": "https://247wallst.com/investing/2026/12/04/morgan-stanleys-andrew-percoco-just-upgraded-rivian-on-r2-demand-heres-what-it-means-for-a-62-year-old-with-100000-in-rivian-stock/?.tsrc=rss",
+     "published": "2026-12-04T20:09+00:00"
     },
     {
-     "title": "FLNC Gains 50% in 1 Week as Storage Orders Grow. Can the Rally Last?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/flnc-gains-50-1-week-133600595.html?.tsrc=rss",
-     "published": "2026-12-04T13:36+00:00"
+     "title": "Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky",
+     "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63892788/spacex-tesla-merger-dilution-kedrosky?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+     "published": "2026-12-04T20:00+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-04T14:54Z",
+   "fetched": "2026-12-04T22:21Z",
    "news": [
     {
-     "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle",
-     "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-devops-market-analysis-144200080.html?.tsrc=rss",
-     "published": "2026-12-04T14:42+00:00"
+     "title": "OpenAI's miss exposes the AI trade's concentration problem",
+     "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
+     "published": "2026-12-04T22:11+00:00"
     },
     {
-     "title": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
-     "link": "https://finance.yahoo.com/healthcare/articles/sleep-fragmentation-analytics-market-outlook-143800801.html?.tsrc=rss",
-     "published": "2026-12-04T14:38+00:00"
+     "title": "Hugging Face CEO: AI's power concentration is 'quite scary'",
+     "link": "https://finance.yahoo.com/video/hugging-face-ceo-ais-power-concentration-is-quite-scary-215718594.html?.tsrc=rss",
+     "published": "2026-12-04T21:57+00:00"
     },
     {
-     "title": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
-     "link": "https://www.tikr.com/blog/musk-says-data-starvation-will-be-the-training-challenge-next-year-thats-good-news-for-reddit?ref=yahoofinance&tlnk=yf-261204-jwmg9x4v&.tsrc=rss",
-     "published": "2026-12-04T14:37+00:00"
+     "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
+     "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
+     "published": "2026-12-04T21:57+00:00"
     },
     {
-     "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
-     "link": "https://finance.yahoo.com/news/qualcomm-downgraded-rivian-upgraded-wall-133405953.html?.tsrc=rss",
-     "published": "2026-12-04T14:34+00:00"
+     "title": "Alphabet's SpaceX Stake Is Down About $6 Billion Since Sept. 30. Here's What It's Worth Now.",
+     "link": "https://www.fool.com/investing/2026/12/04/alphabet-s-spacex-stake-is-down-about-usd6-billion-since-sept-30-here-s-what-it-s-worth-now/?.tsrc=rss",
+     "published": "2026-12-04T21:52+00:00"
     },
     {
-     "title": "Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro",
-     "link": "https://finance.yahoo.com/markets/options/articles/kraken-launches-u-regulated-single-142445937.html?.tsrc=rss",
-     "published": "2026-12-04T14:24+00:00"
+     "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
+     "published": "2026-12-04T21:16+00:00"
     },
     {
-     "title": "Market Chatter: YouTube Considers Allowing Yahoo, Trade Desk Sell Its Ads",
-     "link": "https://finance.yahoo.com/media-advertising/articles/market-chatter-youtube-considers-allowing-141824241.html?.tsrc=rss",
-     "published": "2026-12-04T14:18+00:00"
+     "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
+     "link": "https://www.fool.com/investing/2026/12/04/tesla-s-robotaxi-bet-only-pays-off-if-these-things-are-true/?.tsrc=rss",
+     "published": "2026-12-04T21:14+00:00"
     },
     {
-     "title": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
-     "link": "https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/?.tsrc=rss",
-     "published": "2026-12-04T14:15+00:00"
+     "title": "AI and Quantum Are on a Collision Course. That’s Not Necessarily a Bad Thing.",
+     "link": "https://finance.yahoo.com/m/b8830a11-2dae-3393-9fc8-073fbe70b948/ai-and-quantum-are-on-a.html?.tsrc=rss",
+     "published": "2026-12-04T21:12+00:00"
     },
     {
-     "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
-     "link": "https://www.fool.com/investing/2026/12/04/2-ai-infrastructure-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
-     "published": "2026-12-04T14:15+00:00"
+     "title": "5 Most Popular Cloud Computing Stocks Among Hedge Funds Heading into 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-cloud-computing-210743922.html?.tsrc=rss",
+     "published": "2026-12-04T21:07+00:00"
     },
     {
-     "title": "ObservePoint Helps Enterprises Inventory Post-Quantum-Encryption Across Websites and Third-Party Vendors",
-     "link": "https://finance.yahoo.com/technology/ai/articles/observepoint-helps-enterprises-inventory-post-135700572.html?.tsrc=rss",
-     "published": "2026-12-04T13:57+00:00"
+     "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
+     "link": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/?.tsrc=rss",
+     "published": "2026-12-04T21:06+00:00"
     },
     {
-     "title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
-     "link": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html?.tsrc=rss",
-     "published": "2026-12-04T13:42+00:00"
+     "title": "Amazon bets on trust to get businesses using AI agents",
+     "link": "https://finance.yahoo.com/technology/ai/articles/amazon-bets-trust-businesses-using-205437059.html?.tsrc=rss",
+     "published": "2026-12-04T20:54+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-04T14:54Z",
+   "fetched": "2026-12-04T22:21Z",
    "news": [
+    {
+     "title": "Why Is Redwire Corporation (RDW) Up 18.6% Since Last Earnings Report?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-redwire-corporation-rdw-18-153026166.html?.tsrc=rss",
+     "published": "2026-12-04T15:30+00:00"
+    },
     {
      "title": "Redwire Awarded Follow-On Orders to Modernize and Sustain Stalker UAS Capability Across Existing Marine Corps Fleet",
      "link": "https://finance.yahoo.com/technology/articles/redwire-awarded-orders-modernize-sustain-120000829.html?.tsrc=rss",
@@ -168,18 +173,38 @@
      "title": "HawkEye 360 And 2 Space Stocks To Watch",
      "link": "https://finance.yahoo.com/markets/stocks/articles/hawkeye-360-2-space-stocks-061111711.html?.tsrc=rss",
      "published": "2026-11-28T06:11+00:00"
-    },
-    {
-     "title": "Why Did Redwire Stock Pop on Friday",
-     "link": "https://www.fool.com/investing/2026/11/27/why-did-redwire-stock-pop-on-friday/?.tsrc=rss",
-     "published": "2026-11-27T19:09+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-04T14:54Z",
+   "fetched": "2026-12-04T22:21Z",
    "news": [
+    {
+     "title": "1 Reason D-Wave Could Be the Best Quantum Computing Stock to Buy Before 2027",
+     "link": "https://www.fool.com/investing/2026/12/04/1-reason-d-wave-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
+     "published": "2026-12-04T20:47+00:00"
+    },
+    {
+     "title": "Quantum Computing Stocks Investors Are Watching As Post Quantum Security Takes Center Stage",
+     "link": "https://finance.yahoo.com/technology/ai/articles/quantum-computing-stocks-investors-watching-201226203.html?.tsrc=rss",
+     "published": "2026-12-04T20:12+00:00"
+    },
+    {
+     "title": "Rigetti Computing vs. IonQ vs. D-Wave Quantum: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+     "link": "https://www.fool.com/investing/2026/12/04/rigetti-computing-vs-ionq-vs-d-wave-quantum-which-is-the-better-quantum-computing-stock-to-own-for-the-next-5-years/?.tsrc=rss",
+     "published": "2026-12-04T17:55+00:00"
+    },
+    {
+     "title": "Why I Bought IonQ Last Month, the Quantum Pure Play I Like Best",
+     "link": "https://www.fool.com/investing/2026/12/04/why-i-bought-ionq-last-month-the-quantum-pure-play-i-like-best/?.tsrc=rss",
+     "published": "2026-12-04T17:33+00:00"
+    },
+    {
+     "title": "What Would It Take For IonQ Stock To Recover?",
+     "link": "https://www.trefis.com/stock/ionq/articles/631381/what-would-it-take-for-ionq-stock-to-recover/2026-12-04?.tsrc=rss",
+     "published": "2026-12-04T14:51+00:00"
+    },
     {
      "title": "IonQ Falls 2% as Quantum Stocks Give Back Their NSA Encryption Rally",
      "link": "https://www.tikr.com/blog/ionq-falls-2-as-quantum-stocks-give-back-their-nsa-encryption-rally?ref=yahoofinance&tlnk=yf-261204-pg58g4mg&.tsrc=rss",
@@ -204,31 +229,6 @@
      "title": "Own IonQ? Past Jumps Hint At Some Give-Back",
      "link": "https://www.trefis.com/stock/ionq/articles/631286/own-ionq-past-jumps-hint-at-some-give-back/2026-12-04?.tsrc=rss",
      "published": "2026-12-04T11:00+00:00"
-    },
-    {
-     "title": "IonQ (IONQ) Powered A Quantum Encryption Patent Filing",
-     "link": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-powered-quantum-encryption-001518229.html?.tsrc=rss",
-     "published": "2026-12-04T00:15+00:00"
-    },
-    {
-     "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-rigetti-computing-jumps-as-ai-security-warnings-boost-quantum-encryption-interest/?.tsrc=rss",
-     "published": "2026-12-03T22:58+00:00"
-    },
-    {
-     "title": "“Q-Day Is Coming Much Faster Than Predicted”: IonQ Is Still Down 23% in 2026. Has It Bottomed?",
-     "link": "https://www.tikr.com/blog/q-day-is-coming-much-faster-than-predicted-ionq-is-still-down-23-in-2026-has-it-bottomed?ref=yahoofinance&tlnk=yf-261203-f68c2fg3&.tsrc=rss",
-     "published": "2026-12-03T22:37+00:00"
-    },
-    {
-     "title": "Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades/?.tsrc=rss",
-     "published": "2026-12-03T22:29+00:00"
-    },
-    {
-     "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
-     "link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
-     "published": "2026-12-03T22:13+00:00"
     }
    ]
   }

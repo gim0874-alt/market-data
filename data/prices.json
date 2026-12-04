@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T14:11:26Z",
-  "ok": 3,
+  "updated_at": "2026-12-04T14:20:40Z",
+  "ok": 8,
   "failed": 0,
   "prices": {
     "USDKRW": {
@@ -23,6 +23,55 @@
       "source": "yahoo",
       "stale": false,
       "name": "KODEX 200 (테스트용)"
+    },
+    "RAM": {
+      "price": 5.900000095367432,
+      "asof": "2026-12-03",
+      "source": "yahoo",
+      "stale": false,
+      "name": "Roundhill T-REX DRAM Daily 2X"
+    },
+    "TSLA": {
+      "price": 424.760009765625,
+      "asof": "2026-12-03",
+      "source": "yahoo",
+      "stale": false,
+      "name": "테슬라"
+    },
+    "GOOG": {
+      "price": 287.739990234375,
+      "asof": "2026-12-03",
+      "source": "yahoo",
+      "stale": false,
+      "name": "알파벳 C"
+    },
+    "RDW": {
+      "price": 7.340000152587891,
+      "asof": "2026-12-03",
+      "source": "yahoo",
+      "stale": false,
+      "name": "레드와이어"
+    },
+    "IONQ": {
+      "price": 34.63999938964844,
+      "asof": "2026-12-03",
+      "source": "yahoo",
+      "stale": false,
+      "name": "아이온큐"
+    },
+    "458730": {
+      "price": 14830.0,
+      "asof": "2026-12-04",
+      "source": "yahoo",
+      "stale": false,
+      "name": "TIGER 미국배당다우존스"
+    },
+    "0190C0": {
+      "price": 6465.0,
+      "asof": "2026-12-04",
+      "source": "yahoo",
+      "stale": false,
+      "name": "RISE 현대차고정피지컬AI"
     }
   }
 }

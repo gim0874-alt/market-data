@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:31:43Z",
+  "updated_at": "2026-12-04T14:50:51Z",
   "ok": 8,
   "failed": 0,
   "prices": {
@@ -12,7 +12,7 @@
       "kind": "fx"
     },
     "RAM": {
-      "price": 5.178599834442139,
+      "price": 5.170100212097168,
       "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
@@ -20,7 +20,7 @@
       "kind": "us"
     },
     "TSLA": {
-      "price": 423.5,
+      "price": 412.4700012207031,
       "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
@@ -28,7 +28,7 @@
       "kind": "us"
     },
     "GOOG": {
-      "price": 286.68499755859375,
+      "price": 284.6300048828125,
       "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
@@ -36,7 +36,7 @@
       "kind": "us"
     },
     "RDW": {
-      "price": 7.150000095367432,
+      "price": 7.056700229644775,
       "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
@@ -44,7 +44,7 @@
       "kind": "us"
     },
     "IONQ": {
-      "price": 33.80500030517578,
+      "price": 34.004398345947266,
       "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,

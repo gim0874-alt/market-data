@@ -1,17 +1,22 @@
 {
- "updated_at": "2026-12-04T14:50:57Z",
+ "updated_at": "2026-12-04T14:54:55Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-04T14:50Z",
+   "fetched": "2026-12-04T14:54Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-04T14:50Z",
+   "fetched": "2026-12-04T14:54Z",
    "news": [
+    {
+     "title": "Tesla shareholders are still waiting for answers about a SpaceX merger",
+     "link": "https://finance.yahoo.com/video/tesla-shareholders-are-still-waiting-for-answers-about-a-spacex-merger-145030591.html?.tsrc=rss",
+     "published": "2026-12-04T14:50+00:00"
+    },
     {
      "title": "Robotics and Smart Machines Market to Reach $92.49 Billion by 2030 as Industrial Automation Accelerates - Capitalize on Revenue Surge with Tesla, ABB, FANUC and Figure AI",
      "link": "https://finance.yahoo.com/technology/articles/robotics-smart-machines-market-reach-143900372.html?.tsrc=rss",
@@ -43,30 +48,25 @@
      "published": "2026-12-04T13:58+00:00"
     },
     {
+     "title": "Is FLNC a Value Opportunity or Does Execution Risk Justify Caution?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/flnc-value-opportunity-does-execution-134100155.html?.tsrc=rss",
+     "published": "2026-12-04T13:41+00:00"
+    },
+    {
      "title": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and the future of bitcoin",
      "link": "https://finance.yahoo.com/technology/article/teslas-elon-musk-on-grimy-robotaxis-naps-behind-the-wheel-and-the-future-of-bitcoin-143622278.html?.tsrc=rss",
      "published": "2026-12-04T13:39+00:00"
     },
     {
-     "title": "Should One Number Scare You About Tesla Stock?",
-     "link": "https://www.trefis.com/stock/tsla/articles/631402/should-one-number-scare-you-about-tesla-stock/2026-12-04?.tsrc=rss",
-     "published": "2026-12-04T13:14+00:00"
-    },
-    {
-     "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
-     "link": "https://www.fool.com/investing/2026/12/04/spacex-and-tesla-could-soon-merge-and-history-says-it-s-obvious-what-comes-next/?.tsrc=rss",
-     "published": "2026-12-04T13:00+00:00"
-    },
-    {
-     "title": "OpenAI Hits a Raw Nerve for the Stock Market",
-     "link": "https://finance.yahoo.com/m/318d30df-740b-3546-a133-1e43cf1e1498/openai-hits-a-raw-nerve-for.html?.tsrc=rss",
-     "published": "2026-12-04T12:44+00:00"
+     "title": "FLNC Gains 50% in 1 Week as Storage Orders Grow. Can the Rally Last?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/flnc-gains-50-1-week-133600595.html?.tsrc=rss",
+     "published": "2026-12-04T13:36+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-04T14:50Z",
+   "fetched": "2026-12-04T14:54Z",
    "news": [
     {
      "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle",
@@ -77,6 +77,11 @@
      "title": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
      "link": "https://finance.yahoo.com/healthcare/articles/sleep-fragmentation-analytics-market-outlook-143800801.html?.tsrc=rss",
      "published": "2026-12-04T14:38+00:00"
+    },
+    {
+     "title": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
+     "link": "https://www.tikr.com/blog/musk-says-data-starvation-will-be-the-training-challenge-next-year-thats-good-news-for-reddit?ref=yahoofinance&tlnk=yf-261204-jwmg9x4v&.tsrc=rss",
+     "published": "2026-12-04T14:37+00:00"
     },
     {
      "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
@@ -112,17 +117,12 @@
      "title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
      "link": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html?.tsrc=rss",
      "published": "2026-12-04T13:42+00:00"
-    },
-    {
-     "title": "Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation",
-     "link": "https://247wallst.com/investing/2026/12/04/alphabet-stock-is-29-off-its-high-as-waymo-eyes-a-140-billion-valuation/?.tsrc=rss",
-     "published": "2026-12-04T13:37+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-04T14:50Z",
+   "fetched": "2026-12-04T14:54Z",
    "news": [
     {
      "title": "Redwire Awarded Follow-On Orders to Modernize and Sustain Stalker UAS Capability Across Existing Marine Corps Fleet",
@@ -178,8 +178,13 @@
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-04T14:50Z",
+   "fetched": "2026-12-04T14:54Z",
    "news": [
+    {
+     "title": "IonQ Falls 2% as Quantum Stocks Give Back Their NSA Encryption Rally",
+     "link": "https://www.tikr.com/blog/ionq-falls-2-as-quantum-stocks-give-back-their-nsa-encryption-rally?ref=yahoofinance&tlnk=yf-261204-pg58g4mg&.tsrc=rss",
+     "published": "2026-12-04T14:36+00:00"
+    },
     {
      "title": "IonQ, Inc. (IONQ) is Attracting Investor Attention: Here is What You Should Know",
      "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-inc-ionq-attracting-investor-130004086.html?.tsrc=rss",
@@ -224,11 +229,6 @@
      "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
      "link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
      "published": "2026-12-03T22:13+00:00"
-    },
-    {
-     "title": "Stock Market Today, Dec. 3: D-Wave Quantum Jumps 13% After NSA Cybersecurity Warning Lifts Quantum Stocks",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-d-wave-quantum-jumps-13-after-nsa-cybersecurity-warning-lifts-quantum-stocks/?.tsrc=rss",
-     "published": "2026-12-03T21:56+00:00"
     }
    ]
   }

@@ -1,1 +1,28 @@
-{"updated_at":null,"ok":0,"failed":0,"prices":{}}
+{
+  "updated_at": "2026-12-04T14:11:26Z",
+  "ok": 3,
+  "failed": 0,
+  "prices": {
+    "USDKRW": {
+      "price": 1319.701788,
+      "asof": "2026-12-04",
+      "source": "er-api",
+      "stale": false,
+      "name": "원/달러 환율"
+    },
+    "GOOGL": {
+      "price": 291.7099914550781,
+      "asof": "2026-12-03",
+      "source": "yahoo",
+      "stale": false,
+      "name": "알파벳 A (테스트용)"
+    },
+    "069500": {
+      "price": 82330.0,
+      "asof": "2026-12-04",
+      "source": "yahoo",
+      "stale": false,
+      "name": "KODEX 200 (테스트용)"
+    }
+  }
+}

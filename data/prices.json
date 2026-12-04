@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:20:40Z",
+  "updated_at": "2026-12-04T14:31:43Z",
   "ok": 8,
   "failed": 0,
   "prices": {
@@ -8,56 +8,64 @@
       "asof": "2026-12-04",
       "source": "er-api",
       "stale": false,
-      "name": "원/달러 환율"
+      "name": "원/달러 환율",
+      "kind": "fx"
     },
     "RAM": {
-      "price": 5.900000095367432,
-      "asof": "2026-12-03",
+      "price": 5.178599834442139,
+      "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
-      "name": "Roundhill T-REX DRAM Daily 2X"
+      "name": "Roundhill T-REX DRAM Daily 2X",
+      "kind": "us"
     },
     "TSLA": {
-      "price": 424.760009765625,
-      "asof": "2026-12-03",
+      "price": 423.5,
+      "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
-      "name": "테슬라"
+      "name": "테슬라",
+      "kind": "us"
     },
     "GOOG": {
-      "price": 287.739990234375,
-      "asof": "2026-12-03",
+      "price": 286.68499755859375,
+      "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
-      "name": "알파벳 C"
+      "name": "알파벳 C",
+      "kind": "us"
     },
     "RDW": {
-      "price": 7.340000152587891,
-      "asof": "2026-12-03",
+      "price": 7.150000095367432,
+      "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
-      "name": "레드와이어"
+      "name": "레드와이어",
+      "kind": "us"
     },
     "IONQ": {
-      "price": 34.63999938964844,
-      "asof": "2026-12-03",
+      "price": 33.80500030517578,
+      "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
-      "name": "아이온큐"
+      "name": "아이온큐",
+      "kind": "us"
     },
     "458730": {
       "price": 14830.0,
       "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
-      "name": "TIGER 미국배당다우존스"
+      "name": "TIGER 미국배당다우존스",
+      "kind": "kr"
     },
     "0190C0": {
       "price": 6465.0,
       "asof": "2026-12-04",
       "source": "yahoo",
       "stale": false,
-      "name": "RISE 현대차고정피지컬AI"
+      "name": "RISE 현대차고정피지컬AI",
+      "kind": "kr"
     }
   }
 }

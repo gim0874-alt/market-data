@@ -10,20 +10,6 @@
       "stale": false,
       "name": "원/달러 환율"
     },
-    "GOOGL": {
-      "price": 291.7099914550781,
-      "asof": "2026-12-03",
-      "source": "yahoo",
-      "stale": false,
-      "name": "알파벳 A (테스트용)"
-    },
-    "069500": {
-      "price": 82330.0,
-      "asof": "2026-12-04",
-      "source": "yahoo",
-      "stale": false,
-      "name": "KODEX 200 (테스트용)"
-    },
     "RAM": {
       "price": 5.900000095367432,
       "asof": "2026-12-03",

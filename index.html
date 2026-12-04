@@ -460,7 +460,7 @@ function vHome(){
  if(l){const t=astTotals(l.items),pk=ak.filter(k=>k<todayStr()).pop(),pv=pk?astTotals(S.d.assets[pk].items):null,sr=netPoints().slice(-30).map(p=>p.v);
   h+=`<div class="card hero2"><div class="cardhead"><span class="sub small">순자산 · 지금 (${esc(l.date)} 확인 + 이후 내역)</span><button class="btn sm ghost" data-do="go" data-arg="assets">자세히 ›</button></div><div class="nw">${won(t.net)}</div><div>${pv?dlt(t.net-pv.net)+' <span class="sub small">직전 기록 대비</span>':'<span class="sub small">기록이 쌓이면 증감이 보여요</span>'}</div>${spark(sr)}</div>`}
  else h+=`<div class="card">${emptyBox("💰","내 순자산을 확인해 보세요","통장·적금·투자·대출 잔액을 한 번만 넣으면 순자산과 변화 추이가 보여요.",`<button class="btn" data-do="astall">자산 입력하기</button>`)}</div>`;
- h+=flowCard()+insightCard();
+ h+=checkCard()+flowCard()+insightCard();
  const left=new Date(now.getFullYear(),now.getMonth()+1,0).getDate()-now.getDate()+1,rem=ms.btot-ms.spent;
  h+=`<div class="card"><div class="cardhead"><h2>${now.getMonth()+1}월 지출</h2><button class="btn sm ghost" data-do="go" data-arg="ledger">가계부 ›</button></div>`;
  if(!ms.out.length&&!ms.btot)h+=emptyBox("🧾","이번 달 첫 지출을 기록해 보세요","오른쪽 아래 ＋ 버튼으로 10초 만에 입력할 수 있어요.",`<button class="btn" data-do="txnew">지출 입력하기</button>`)+"</div>";
@@ -588,13 +588,13 @@ function astSave(){
  saveAssets(items);ovClose(null);toast("자산을 저장했어요.")}
 /* ---- 종목 ---- */
 function hSheet(id){
- const ex=id&&S.d.hold[id],lv=ex&&holdLive()[id];U.h=ex?{id:id,name:ex.name,ticker:ex.ticker||"",cur:ex.cur||"KRW",qty:String(Math.round(lv.qty*1e4)/1e4),avg:String(Math.round(lv.avg*100)/100),price:ex.price==null?"":String(ex.price)}:{id:null,name:"",ticker:"",cur:"KRW",qty:"",avg:"",price:""};
- drawer(ex?"종목 수정":"종목 추가",`${fld("종목 이름",inp("h.name",U.h.name,{ph:"예: 삼성전자"}))}${fld("종목 코드 (선택)",inp("h.ticker",U.h.ticker,{ph:"예: 005930"}))}${fld("통화",`<select data-in="f" data-arg="h.cur"><option value="KRW" ${U.h.cur==="KRW"?"selected":""}>원화 (KRW)</option><option value="USD" ${U.h.cur==="USD"?"selected":""}>달러 (USD)</option></select>`)}${fld("보유 수량",inp("h.qty",U.h.qty,{type:"number",num:1,ph:"0"}))}${fld("평균 단가",inp("h.avg",U.h.avg,{type:"number",num:1,ph:"0"}))}${fld("현재가",inp("h.price",U.h.price,{type:"number",num:1,ph:"0",id:"hpx"}))}<p class="small sub">현재가는 직접 입력해요. 입력하면 평가금액과 손익이 바로 계산돼요.</p><div class="row" style="margin-top:14px"><button class="btn" data-do="hsave" style="flex:1">저장</button>${ex?'<button class="btn danger ghost" data-do="hdel">삭제</button>':""}</div>`);
+ const ex=id&&S.d.hold[id],lv=ex&&holdLive()[id];U.h=ex?{id:id,type:ex.type||"stock",name:ex.name,ticker:ex.ticker||"",cur:ex.cur||"KRW",qty:String(Math.round(lv.qty*1e4)/1e4),avg:String(Math.round(lv.avg*100)/100),price:ex.price==null?"":String(ex.price)}:{id:null,type:"stock",name:"",ticker:"",cur:"KRW",qty:"",avg:"",price:""};
+ drawer(ex?"종목 수정":"종목 추가",`${fld("종목 이름",inp("h.name",U.h.name,{ph:"예: 삼성전자"}))}${fld("종목 코드 (선택)",inp("h.ticker",U.h.ticker,{ph:"예: 005930"}))}${fld("통화",`<select data-in="f" data-arg="h.cur"><option value="KRW" ${U.h.cur==="KRW"?"selected":""}>원화 (KRW)</option><option value="USD" ${U.h.cur==="USD"?"selected":""}>달러 (USD)</option></select>`)}${fld("유형 (점검 기준에 쓰여요)",`<select data-in="f" data-arg="h.type">${HTYPES.map(t=>`<option value="${t[0]}" ${U.h.type===t[0]?"selected":""}>${t[1]}</option>`).join("")}</select>`)}${fld("보유 수량",inp("h.qty",U.h.qty,{type:"number",num:1,ph:"0"}))}${fld("평균 단가",inp("h.avg",U.h.avg,{type:"number",num:1,ph:"0"}))}${fld("현재가",inp("h.price",U.h.price,{type:"number",num:1,ph:"0",id:"hpx"}))}<p class="small sub">현재가는 직접 입력해요. 입력하면 평가금액과 손익이 바로 계산돼요.</p><div class="row" style="margin-top:14px"><button class="btn" data-do="hsave" style="flex:1">저장</button>${ex?'<button class="btn danger ghost" data-do="hdel">삭제</button>':""}</div>`);
  setTimeout(()=>{const e=$(ex?"#hpx":"[data-arg='h.name']");if(e)e.focus()},80)}
 function hSave(){
  const h=U.h,nm=h.name.trim(),q=Number(h.qty),a=Number(h.avg),p=h.price===""?null:Number(h.price);
  if(!nm){toast("종목 이름을 입력해 주세요.");return}if(h.qty===""||!fin(q)||q<=0){toast("수량을 입력해 주세요.");return}if(h.avg===""||!fin(a)||a<0){toast("평균 단가를 입력해 주세요.");return}if(p!==null&&(!fin(p)||p<0)){toast("현재가가 올바르지 않아요.");return}
- put("hold",h.id||uid(),Object.assign({},h.id&&S.d.hold[h.id]||{},{name:nm.slice(0,30),ticker:h.ticker.trim().slice(0,12),cur:h.cur==="USD"?"USD":"KRW",qty:q,avg:a,price:p,pat:todayStr(),cald:todayStr(),cal:new Date().toISOString()}));ovClose(null);toast("저장했어요.")}
+ put("hold",h.id||uid(),Object.assign({},h.id&&S.d.hold[h.id]||{},{type:h.type||"stock",name:nm.slice(0,30),ticker:h.ticker.trim().slice(0,12),cur:h.cur==="USD"?"USD":"KRW",qty:q,avg:a,price:p,pat:todayStr(),cald:todayStr(),cal:new Date().toISOString()}));ovClose(null);toast("저장했어요.")}
 function pxAll(){
  U.px={};const rows=holds().sort((a,b)=>a.name<b.name?-1:1);
  drawer("현재가 한꺼번에 입력",`<p class="sub small">바뀐 종목의 현재가만 적어 주세요.</p>${rows.map(h=>`<div class="act" style="align-items:center"><span style="flex:1"><b>${esc(h.name)}</b><br><small class="sub">${h.cur==="USD"?"달러":"원화"} · 현재 ${pxs(h.price,h.cur==="USD")}</small></span><input class="px" type="number" inputmode="decimal" step="any" min="0" data-in="px" data-arg="${esc(h.id)}" placeholder="${h.price==null?"현재가":esc(h.price)}" aria-label="${esc(h.name)} 현재가"></div>`).join("")}<div class="row" style="margin-top:14px"><button class="btn" data-do="pxsave" style="flex:1">저장</button></div>`)}
@@ -802,8 +802,38 @@ function applyPrices(d){
  holds().forEach(h=>{const p=h.ticker?P[h.ticker]:null;if(!p)return;if(p.stale||!(p.price>0)){stale++;return}
   const us=(p.kind||(/^[A-Z]{1,5}$/.test(h.ticker)?"us":"kr"))==="us";let np=us?(h.cur==="USD"?p.price:fxv?p.price*fxv:null):p.price;if(!(np>0))return;np=+np.toFixed(2);
   if(p.asof>asof)asof=p.asof;if(np!==h.price){put("hold",h.id,Object.assign({},S.d.hold[h.id],{price:np,pat:p.asof}),true);n++}});
- S.px={updated:d.updated_at,asof:asof,stale:stale,fx:fxv||null}}
-function boot(){syncPrices().then(()=>{autoPost();render(true)})}
+ S.px={updated:d.updated_at,asof:asof,stale:stale,fx:fxv||null};S.chg={};holds().forEach(h=>{const p=h.ticker?P[h.ticker]:null;if(p&&!p.stale&&p.prev>0&&p.price>0)S.chg[h.ticker]=(p.price/p.prev-1)*100})}
+function boot(){loadNews();syncPrices().then(()=>{autoPost();render(true)})}
+/* ================= 오늘의 점검 (클로드 호출 없이 계산) ================= */
+const HTYPES=[["stock","일반 종목"],["hv","고변동 종목"],["lev","레버리지 ETF"],["etf","분산 ETF·지수"]];
+const SPAM=/\b(market (report|size|analysis|outlook|research|forecast|to reach|growth|share)|cagr|forecast period|industry analysis)\b/i;
+function loadNews(){
+ if(typeof fetch!=="function"||!/^https?:/.test(location.protocol))return;
+ fetch("data/news.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{S.news=d&&d.items?d.items:null;if(S.ready)render(true)},()=>{})}
+function invChecks(){
+ const out=[],hc=holdCalc();if(!hc.rows.length||!(hc.tv>0))return out;
+ const cu=curAssets(),net=cu?astTotals(cu.items).net:0,ty=r=>r.h.type||"stock",ok=hc.rows.filter(r=>r.ok);
+ ok.filter(r=>ty(r)!=="etf").sort((a,b)=>b.val-a.val).forEach(r=>{const p=r.val/hc.tv*100;
+  if(p>=20)out.push({lv:2,i:"🚨",t:`${r.h.name}이(가) 보유 주식의 ${p.toFixed(0)}%예요. 한 종목 20% 이상은 경고 구간이에요.`,tk:r.h.ticker});
+  else if(p>=10)out.push({lv:1,i:"⚠️",t:`${r.h.name}이(가) 보유 주식의 ${p.toFixed(0)}%예요. 한 종목 10% 이상은 점검 구간이에요.`,tk:r.h.ticker})});
+ const lev=sum(ok.filter(r=>ty(r)==="lev").map(r=>r.val));
+ if(lev>0&&net>0){const p=lev/net*100,l=lev*.5/net*100;
+  if(p>=10)out.push({lv:2,i:"🚨",t:`레버리지 ETF가 순자산의 ${p.toFixed(1)}%예요. 반토막 나면 순자산이 ${l.toFixed(1)}% 줄어요. (한도 10%)`,tk:(ok.filter(r=>ty(r)==="lev")[0]||{h:{}}).h.ticker});
+  else if(p>=5)out.push({lv:1,i:"⚠️",t:`레버리지 ETF가 순자산의 ${p.toFixed(1)}%예요. 반토막 나면 순자산이 ${l.toFixed(1)}% 줄어요. (점검 5% / 한도 10%)`})}
+ ok.forEach(r=>{const g=S.chg&&r.h.ticker?S.chg[r.h.ticker]:null;if(g==null)return;const th=ty(r)==="hv"||ty(r)==="lev"?10:5;
+  if(Math.abs(g)>=th)out.push({lv:1,i:g>0?"📈":"📉",t:`${r.h.name} 전일 대비 ${g>0?"+":""}${g.toFixed(1)}% (기준 ±${th}%)`,tk:r.h.ticker})});
+ return out}
+function schedChecks(){
+ const out=[],t=todayStr(),tm=shiftDate(t,1),c=cfg();
+ c.fixed.forEach(f=>{const d=nextOcc(f);if(d===t)out.push({lv:0,i:"🔔",t:`오늘 ${f.name} ${won(f.amount)}${f.t==="in"?" 입금":f.t==="tr"?" 이체":" 출금"} 예정이에요.`});else if(d===tm)out.push({lv:0,i:"🔔",t:`내일 ${f.name} ${won(f.amount)}${f.t==="in"?" 입금":f.t==="tr"?" 이체":" 출금"} 예정이에요.`})});
+ return out}
+function checkCard(){
+ const inv=invChecks(),sc=schedChecks();if(!inv.length&&!sc.length&&!S.px)return"";
+ const all=inv.sort((a,b)=>b.lv-a.lv).concat(sc),tks=[];inv.forEach(x=>{if(x.tk&&tks.indexOf(x.tk)<0)tks.push(x.tk)});
+ let news="";if(S.news){tks.slice(0,3).forEach(tk=>{const n=S.news[tk];if(!n)return;const l=(n.news||[]).filter(x=>!SPAM.test(x.title)).slice(0,2);if(l.length)news+=`<div class="small" style="margin-top:8px"><b>${esc(n.name||tk)} 최근 소식</b>${l.map(x=>`<div><a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer">${esc(x.published.slice(5,10))} · ${esc(x.title.slice(0,90))}</a></div>`).join("")}</div>`})}
+ const stale=S.px&&S.px.stale?`<div class="small sub">⚠️ 시세 ${S.px.stale}종목은 갱신 실패 (이전 값 사용 중)</div>`:"";
+ return`<div class="card"><div class="cardhead"><h2>🩺 오늘의 점검</h2><span class="small sub">${S.px?esc(S.px.asof||"")+" 종가 기준":""}</span></div>${all.length?all.map(x=>`<div class="act" style="align-items:center"><span style="font-size:20px">${x.i}</span><span>${esc(x.t)}</span></div>`).join(""):'<p class="sub small" style="margin:0">지금은 점검할 항목이 없어요. ✅</p>'}${stale}${news}
+ <details style="margin-top:10px"><summary class="small sub">점검 기준 보기</summary><div class="small sub" style="margin-top:6px">• 한 종목 비중: 10% 이상 점검, 20% 이상 경고. 대형 금융사 가이드는 5~10%를 주의, 10% 초과를 적극 관리 구간으로 봐요. 분산 ETF는 제외해요.<br>• 레버리지 ETF: 합의된 비중 기준은 없어서 "절반 손실이 나도 순자산 감소가 5% 이내"가 되도록 순자산의 10%를 한도로 정했어요.<br>• 일일 변동: 일반 ±5%, 고변동·레버리지 ±10%. (고변동 종목은 5% 넘는 변동이 잦아서 기준을 높였어요.)<br>• 이 기준은 점검용이며 매매 권유가 아니에요.</div></details></div>`}
 
 /* ================= 규칙 · 역산 · 이체 화면 ================= */
 const RULES=[["none","그날 그대로"],["prev","휴일·주말이면 전날"],["next","휴일·주말이면 다음 영업일"]];

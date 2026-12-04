@@ -35,10 +35,12 @@ def yahoo(symbol):
         "https://query1.finance.yahoo.com/v8/finance/chart/%s?range=5d&interval=1d" % symbol))
     res = d["chart"]["result"][0]
     ts, closes = res["timestamp"], res["indicators"]["quote"][0]["close"]
-    for t, c in reversed(list(zip(ts, closes))):
-        if c:
-            return float(c), datetime.datetime.utcfromtimestamp(t).date().isoformat()
-    raise ValueError("yahoo: 종가 없음")
+    pts = [(t, c) for t, c in zip(ts, closes) if c]
+    if not pts:
+        raise ValueError("yahoo: 종가 없음")
+    t, c = pts[-1]
+    prev = float(pts[-2][1]) if len(pts) > 1 else None
+    return float(c), datetime.datetime.utcfromtimestamp(t).date().isoformat(), prev
 
 
 def stooq_us(ticker):
@@ -75,14 +77,16 @@ def fetch_one(sym, prev_item, fns=None):
     for name, fn in (fns or sources(sym)):
         for attempt in range(2):
             try:
-                price, asof = fn()
+                res = fn()
+                price, asof = res[0], res[1]
+                prev = res[2] if len(res) > 2 else None
                 if not (price > 0):
                     raise ValueError("가격이 0 이하")
                 if prev_item and prev_item.get("price"):
                     jump = abs(price / prev_item["price"] - 1)
                     if jump > MAX_JUMP:
                         raise ValueError("이전 대비 %.0f%% 변동: 이상값으로 거부" % (jump * 100))
-                return {"price": price, "asof": asof, "source": name, "stale": False}, errors
+                return {"price": price, "asof": asof, "source": name, "stale": False, "prev": prev}, errors
             except Exception as e:  # noqa
                 errors.append("%s: %s" % (name, e))
                 time.sleep(1)

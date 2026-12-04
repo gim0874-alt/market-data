@@ -1,0 +1,8 @@
+{
+  "_note": "처음엔 3개로 시험합니다. 7종목은 확정되면 여기에만 추가하세요. kind: fx | us | kr",
+  "symbols": [
+    {"id": "USDKRW", "kind": "fx",  "name": "원/달러 환율"},
+    {"id": "GOOGL",  "kind": "us",  "name": "알파벳 A (테스트용)"},
+    {"id": "069500", "kind": "kr",  "name": "KODEX 200 (테스트용)"}
+  ]
+}

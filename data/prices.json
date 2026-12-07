@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T22:21:32Z",
+  "updated_at": "2026-12-07T09:05:40Z",
   "ok": 8,
   "failed": 0,
   "prices": {
     "USDKRW": {
-      "price": 1319.701788,
-      "asof": "2026-12-04",
+      "price": 1317.635207,
+      "asof": "2026-12-07",
       "source": "er-api",
       "stale": false,
       "prev": null,
@@ -58,20 +58,20 @@
       "kind": "us"
     },
     "458730": {
-      "price": 14830.0,
-      "asof": "2026-12-04",
+      "price": 14795.0,
+      "asof": "2026-12-07",
       "source": "yahoo",
       "stale": false,
-      "prev": 14815.0,
+      "prev": 14830.0,
       "name": "TIGER 미국배당다우존스",
       "kind": "kr"
     },
     "0190C0": {
-      "price": 6465.0,
-      "asof": "2026-12-04",
+      "price": 6485.0,
+      "asof": "2026-12-07",
       "source": "yahoo",
       "stale": false,
-      "prev": 6850.0,
+      "prev": 6465.0,
       "name": "RISE 현대차고정피지컬AI",
       "kind": "kr"
     }

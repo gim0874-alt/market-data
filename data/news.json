@@ -1,73 +1,108 @@
 {
- "updated_at": "2026-12-07T22:30:50Z",
+ "updated_at": "2026-12-08T08:44:55Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-07T22:30Z",
+   "fetched": "2026-12-08T08:44Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-07T22:30Z",
+   "fetched": "2026-12-08T08:44Z",
    "news": [
     {
-     "title": "Musk's SpaceX and Tesla end merger talks",
-     "link": "https://finance.yahoo.com/technology/articles/spacex-tesla-end-merger-talks-134330303.html?.tsrc=rss",
-     "published": "2026-12-07T22:19+00:00"
+     "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
+     "link": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?.tsrc=rss",
+     "published": "2026-12-08T06:55+00:00"
+    },
+    {
+     "title": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
+     "link": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r&.tsrc=rss",
+     "published": "2026-12-08T06:51+00:00"
+    },
+    {
+     "title": "TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings",
+     "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS?.tsrc=rss",
+     "published": "2026-12-08T04:36+00:00"
+    },
+    {
+     "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-042238728.html?.tsrc=rss",
+     "published": "2026-12-08T04:22+00:00"
     },
     {
      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
      "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-     "published": "2026-12-07T22:18+00:00"
+     "published": "2026-12-08T04:16+00:00"
     },
     {
-     "title": "Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/?.tsrc=rss",
-     "published": "2026-12-07T22:13+00:00"
+     "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+     "link": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
+     "published": "2026-12-08T04:00+00:00"
     },
     {
-     "title": "Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html?.tsrc=rss",
-     "published": "2026-12-07T22:11+00:00"
+     "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+     "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss",
+     "published": "2026-12-08T03:59+00:00"
     },
     {
-     "title": "Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
-     "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
-     "published": "2026-12-07T21:44+00:00"
+     "title": "Tesla (TSLA) Shares Just Hit a Speed Bump. Here’s What Went Wrong",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-shares-just-hit-034109640.html?.tsrc=rss",
+     "published": "2026-12-08T03:41+00:00"
     },
     {
-     "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
-     "link": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html?.tsrc=rss",
-     "published": "2026-12-07T21:38+00:00"
+     "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+     "link": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
+     "published": "2026-12-08T02:57+00:00"
     },
     {
-     "title": "Update: Wall Street Logs Back-to-Back Declines as Tesla, Nvidia Slide",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-logs-back-back-213805716.html?.tsrc=rss",
-     "published": "2026-12-07T21:38+00:00"
-    },
-    {
-     "title": "US Equity Markets End Lower Amid Nvidia Concerns, Tesla-SpaceX Merger Talks End",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212638717.html?.tsrc=rss",
-     "published": "2026-12-07T21:26+00:00"
-    },
-    {
-     "title": "How major US stock indexes fared Monday 12/7/2026",
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html?.tsrc=rss",
-     "published": "2026-12-07T21:26+00:00"
-    },
-    {
-     "title": "Stocks Drop Again on Monday, Dragged by Tesla's Failure to Merge With SpaceX and Nvidia's Continued Woes",
-     "link": "https://www.ibtimes.com/stocks-fall-tesla-spacex-merger-nvidia-controversy-3810616?.tsrc=rss",
-     "published": "2026-12-07T21:02+00:00"
+     "title": "Here's Why Tesla Stock Crashed Today",
+     "link": "https://www.fool.com/investing/2026/12/07/why-tesla-stock-crashed-today/?.tsrc=rss",
+     "published": "2026-12-08T02:48+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-07T22:30Z",
+   "fetched": "2026-12-08T08:44Z",
    "news": [
+    {
+     "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
+     "link": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux?.tsrc=rss",
+     "published": "2026-12-08T08:12+00:00"
+    },
+    {
+     "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+     "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/?.tsrc=rss",
+     "published": "2026-12-08T05:01+00:00"
+    },
+    {
+     "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+     "link": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
+     "published": "2026-12-08T05:01+00:00"
+    },
+    {
+     "title": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+     "link": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss",
+     "published": "2026-12-08T01:41+00:00"
+    },
+    {
+     "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
+     "link": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss",
+     "published": "2026-12-08T00:02+00:00"
+    },
+    {
+     "title": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+     "link": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq&.tsrc=rss",
+     "published": "2026-12-07T23:39+00:00"
+    },
+    {
+     "title": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
+     "link": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp&.tsrc=rss",
+     "published": "2026-12-07T22:43+00:00"
+    },
     {
      "title": "Wall Street is sorting the AI trade by who can pay for it",
      "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
@@ -82,47 +117,12 @@
      "title": "Chamath Palihapitiya’s Biggest Lesson From Warren Buffett: Find Your Edge and Never Deviate",
      "link": "https://247wallst.com/investing/2026/12/07/chamath-palihapitiyas-biggest-lesson-from-warren-buffett-find-your-edge-and-never-deviate/?.tsrc=rss",
      "published": "2026-12-07T22:07+00:00"
-    },
-    {
-     "title": "What Vance's call for stronger export controls could mean for open source AI",
-     "link": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html?.tsrc=rss",
-     "published": "2026-12-07T21:40+00:00"
-    },
-    {
-     "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-     "link": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html?.tsrc=rss",
-     "published": "2026-12-07T21:38+00:00"
-    },
-    {
-     "title": "Why the AI labs want to slow down, and what it means for you",
-     "link": "https://finance.yahoo.com/video/why-the-ai-labs-want-to-slow-down-and-what-it-means-for-you-213057616.html?.tsrc=rss",
-     "published": "2026-12-07T21:30+00:00"
-    },
-    {
-     "title": "Amazon’s (AMZN) AI Business Could Earn More Than Wall Street Expects",
-     "link": "https://finance.yahoo.com/technology/ai/articles/amazon-amzn-ai-business-could-211400191.html?.tsrc=rss",
-     "published": "2026-12-07T21:14+00:00"
-    },
-    {
-     "title": "Another data center is coming to Georgia. How many are in the state?",
-     "link": "https://www.usatoday.com/story/news/state/georgia/2026/12/07/another-google-data-center-could-come-to-georgia-what-to-know/93131238007/?.tsrc=rss",
-     "published": "2026-12-07T20:57+00:00"
-    },
-    {
-     "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
-     "link": "https://stocktwits.com/news-articles/markets/equity/ai-data-center-builders-tap-junk-bond-market-for-nearly-7-b/cN5WMIQR9MC?.tsrc=rss",
-     "published": "2026-12-07T20:43+00:00"
-    },
-    {
-     "title": "This AI dip is a buying opportunity: 5 stocks to own",
-     "link": "https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own?.tsrc=rss",
-     "published": "2026-12-07T20:25+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-07T22:30Z",
+   "fetched": "2026-12-08T08:44Z",
    "news": [
     {
      "title": "Redwire (RDW) Dropped, What Is Behind The Latest Attention?",
@@ -178,8 +178,18 @@
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-07T22:30Z",
+   "fetched": "2026-12-08T08:44Z",
    "news": [
+    {
+     "title": "IONQ Stock Rises Overnight After Winning Notch Compute’s Utah Quantum Investment: Retail Says ‘Powerhouse In Making’",
+     "link": "https://stocktwits.com/news-articles/markets/equity/ionq-stock-notch-compute-utah-quantum-investment/cN500dBR9uH?.tsrc=rss",
+     "published": "2026-12-08T07:28+00:00"
+    },
+    {
+     "title": "Stock Market Today, Dec. 7: IonQ Rises Following Quantum Computer Deals",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-ionq-rises-following-quantum-computer-deals/?.tsrc=rss",
+     "published": "2026-12-07T22:23+00:00"
+    },
     {
      "title": "IonQ and Notch Compute Sign a Multi-Year, Multi-Product Agreement to Bring Quantum Computing, Networking, and Sensing to Utah",
      "link": "https://finance.yahoo.com/technology/ai/articles/ionq-notch-compute-sign-multi-210500683.html?.tsrc=rss",
@@ -219,16 +229,6 @@
      "title": "IonQ Rises 2% on £12.9 Million UK Quantum Deal: “Something Exclusive to IonQ”",
      "link": "https://www.tikr.com/blog/ionq-rises-2-on-12-9-million-uk-quantum-deal-something-exclusive-to-ionq?ref=yahoofinance&tlnk=yf-261207-mcpjr635&.tsrc=rss",
      "published": "2026-12-07T14:32+00:00"
-    },
-    {
-     "title": "Gix Internet: Quantum X Labs Builds on NSA Encryption Guidance with Launch of New Quantum Cybersecurity Solution for Verifying the Integrity of Cryptographic Keys",
-     "link": "https://finance.yahoo.com/technology/ai/articles/gix-internet-quantum-x-labs-133200335.html?.tsrc=rss",
-     "published": "2026-12-07T13:32+00:00"
-    },
-    {
-     "title": "IonQ, QBTS and RGTI: comparing three quantum computing stocks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-qbts-rgti-comparing-three-132449741.html?.tsrc=rss",
-     "published": "2026-12-07T13:24+00:00"
     }
    ]
   }

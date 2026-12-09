@@ -1,128 +1,128 @@
 {
- "updated_at": "2026-12-08T22:26:17Z",
+ "updated_at": "2026-12-09T09:35:08Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-08T22:26Z",
+   "fetched": "2026-12-09T09:35Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-08T22:26Z",
+   "fetched": "2026-12-09T09:35Z",
    "news": [
     {
-     "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-     "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-     "published": "2026-12-08T22:13+00:00"
+     "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
+     "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-retail-spacex-selloff-lockup-tesla-stake-ends-this-month/cN5jpsQR9vC?.tsrc=rss",
+     "published": "2026-12-09T09:01+00:00"
     },
     {
-     "title": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says",
-     "link": "https://stocktwits.com/news-articles/markets/equity/tesla-space-x-merger-fallout-an-arithmetic-problem-sequoia-s-maguire-says/cN5KcpeR9Hy?.tsrc=rss",
-     "published": "2026-12-08T22:11+00:00"
+     "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger Talks Resuming",
+     "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982904/kalshi-trader-made-nearly-1-million-betting-on-jensen-huangs-return-now-he-sees-tesla-spacex-merger-talks-resuming?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+     "published": "2026-12-09T08:30+00:00"
     },
     {
-     "title": "Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders.",
-     "link": "https://www.fool.com/investing/2026/12/08/tesla-is-selling-a-29990-robotaxi-with-a-299-monthly-fee-heres-the-math-that-matters-for-shareholders/?.tsrc=rss",
-     "published": "2026-12-08T21:50+00:00"
+     "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+     "link": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "published": "2026-12-09T07:12+00:00"
     },
     {
-     "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-     "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%27s.html?.tsrc=rss",
-     "published": "2026-12-08T21:39+00:00"
+     "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+     "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+     "published": "2026-12-09T04:05+00:00"
     },
     {
-     "title": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
-     "link": "https://www.tikr.com/blog/spacexs-180-day-lockup-ends-102-billion-of-stock-can-trade-tomorrow-days-after-tesla-merger-talks-died?ref=yahoofinance&tlnk=yf-261208-q72qh6gm&.tsrc=rss",
-     "published": "2026-12-08T21:35+00:00"
+     "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
+     "link": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss",
+     "published": "2026-12-09T03:41+00:00"
     },
     {
-     "title": "US stocks advance ahead of Fed decision",
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
-     "published": "2026-12-08T21:33+00:00"
+     "title": "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
+     "link": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP?.tsrc=rss",
+     "published": "2026-12-09T02:13+00:00"
     },
     {
-     "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-     "link": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
-     "published": "2026-12-08T21:16+00:00"
+     "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
+     "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
+     "published": "2026-12-09T01:35+00:00"
     },
     {
-     "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-     "link": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
-     "published": "2026-12-08T21:10+00:00"
+     "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+     "link": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html?.tsrc=rss",
+     "published": "2026-12-09T00:20+00:00"
     },
     {
-     "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
-     "published": "2026-12-08T21:08+00:00"
+     "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss",
+     "published": "2026-12-08T23:54+00:00"
     },
     {
-     "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It’s AI’s Biggest Battleground.",
-     "link": "https://finance.yahoo.com/m/f2e8003b-439c-3d91-a810-1dbc3c167476/oracle-stock-has-a-massive.html?.tsrc=rss",
-     "published": "2026-12-08T20:58+00:00"
+     "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
+     "link": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/?.tsrc=rss",
+     "published": "2026-12-08T22:51+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-08T22:26Z",
+   "fetched": "2026-12-09T09:35Z",
    "news": [
+    {
+     "title": "Neo4j Showcases AI Momentum",
+     "link": "https://finance.yahoo.com/technology/ai/articles/neo4j-showcases-ai-momentum-080100030.html?.tsrc=rss",
+     "published": "2026-12-09T08:01+00:00"
+    },
+    {
+     "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+     "link": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/?.tsrc=rss",
+     "published": "2026-12-09T07:25+00:00"
+    },
+    {
+     "title": "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/doordash-dash-planning-drone-delivery-054217116.html?.tsrc=rss",
+     "published": "2026-12-09T05:42+00:00"
+    },
+    {
+     "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+     "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/?.tsrc=rss",
+     "published": "2026-12-09T03:41+00:00"
+    },
+    {
+     "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+     "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html?.tsrc=rss",
+     "published": "2026-12-09T00:22+00:00"
+    },
+    {
+     "title": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+     "link": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
+     "published": "2026-12-08T23:12+00:00"
+    },
+    {
+     "title": "Gold Gets a Second Look Amid Crypto Jitters",
+     "link": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
+     "published": "2026-12-08T23:06+00:00"
+    },
+    {
+     "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+     "link": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
+     "published": "2026-12-08T22:35+00:00"
+    },
+    {
+     "title": "Anthropic Limits Claude's Ability to Crack Cryptography",
+     "link": "https://www.cryptoprowl.com/releases/anthropic-limits-claudes-ability-to-crack-cryptography-8294?.tsrc=rss",
+     "published": "2026-12-08T22:18+00:00"
+    },
     {
      "title": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
      "link": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
      "published": "2026-12-08T21:05+00:00"
-    },
-    {
-     "title": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
-     "link": "https://finance.yahoo.com/technology/ai/articles/intellicheck-appoints-former-google-privacy-210500996.html?.tsrc=rss",
-     "published": "2026-12-08T21:05+00:00"
-    },
-    {
-     "title": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
-     "link": "https://finance.yahoo.com/technology/ai/articles/optical-character-recognition-ocr-market-210100468.html?.tsrc=rss",
-     "published": "2026-12-08T21:01+00:00"
-    },
-    {
-     "title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
-     "link": "https://finance.yahoo.com/technology/ai/articles/machine-translation-market-forecast-grow-210000642.html?.tsrc=rss",
-     "published": "2026-12-08T21:00+00:00"
-    },
-    {
-     "title": "Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano",
-     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/is-the-market-overestimating-bitcoins-quantum-risk-claude-ai-answers-anthony-pompliano/?.tsrc=rss",
-     "published": "2026-12-08T20:17+00:00"
-    },
-    {
-     "title": "Google Is “Not Monetizing Those Searches” Like Web Searches, Warns M.G. Siegler. That’s a Problem for Alphabet",
-     "link": "https://www.tikr.com/blog/google-is-not-monetizing-those-searches-like-web-searches-warns-m-g-siegler-thats-a-problem-for-alphabet?ref=yahoofinance&tlnk=yf-261208-pv29h7c3&.tsrc=rss",
-     "published": "2026-12-08T20:13+00:00"
-    },
-    {
-     "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-     "link": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
-     "published": "2026-12-08T20:00+00:00"
-    },
-    {
-     "title": "Alphabet Stocks Rise as Stifel Opens Coverage at Hold With a $300 Target",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-stifel-opens-192228292.html?.tsrc=rss",
-     "published": "2026-12-08T19:22+00:00"
-    },
-    {
-     "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
-     "link": "https://finance.yahoo.com/technology/articles/doordash-wing-bring-drone-delivery-184608930.html?.tsrc=rss",
-     "published": "2026-12-08T18:46+00:00"
-    },
-    {
-     "title": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-jim-cramer-bought-alphabet-184249732.html?.tsrc=rss",
-     "published": "2026-12-08T18:42+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-08T22:26Z",
+   "fetched": "2026-12-09T09:35Z",
    "news": [
     {
      "title": "Redwire (RDW) Dropped, What Is Behind The Latest Attention?",
@@ -178,8 +178,23 @@
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-08T22:26Z",
+   "fetched": "2026-12-09T09:35Z",
    "news": [
+    {
+     "title": "IonQ Sees Over $500 Million in Revenue This Year, Sets Sights on $1 Billion",
+     "link": "https://www.marketbeat.com/instant-alerts/event-ionq-sees-over-500-million-in-revenue-this-year-sets-sights-on-1-billion-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "published": "2026-12-09T08:12+00:00"
+    },
+    {
+     "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One",
+     "link": "https://www.fool.com/investing/2026/12/09/not-ionq-not-d-wave-if-i-could-buy-and-hold-only-1-quantum-computing-stock-through-2030-it-would-be-this-one/?.tsrc=rss",
+     "published": "2026-12-09T05:20+00:00"
+    },
+    {
+     "title": "Zacks Investment Ideas feature highlights: IonQ, D-Wave and Rigetti",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-045900188.html?.tsrc=rss",
+     "published": "2026-12-09T04:59+00:00"
+    },
     {
      "title": "Is IonQ a Millionaire-Maker Stock for 2027?",
      "link": "https://www.fool.com/investing/2026/12/08/is-ionq-a-millionaire-maker-stock-for-2027/?.tsrc=rss",
@@ -214,21 +229,6 @@
      "title": "The NSA and OpenAI Just Validated IonQ’s Biggest Bet, So I’m Buying",
      "link": "https://247wallst.com/investing/2026/12/08/the-nsa-and-openai-just-validated-ionqs-biggest-bet-so-im-buying/?.tsrc=rss",
      "published": "2026-12-08T15:45+00:00"
-    },
-    {
-     "title": "What Is Driving Rigetti Stock's 61% Fall?",
-     "link": "https://www.trefis.com/stock/rgti/articles/632168/what-is-driving-rigetti-stock-s-61-fall/2026-12-08?.tsrc=rss",
-     "published": "2026-12-08T14:45+00:00"
-    },
-    {
-     "title": "Quantum Names Form Bullish Cup-With-Handles: Stocks to Watch",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/quantum-names-form-bullish-cup-144100587.html?.tsrc=rss",
-     "published": "2026-12-08T14:41+00:00"
-    },
-    {
-     "title": "If Losses Keep Widening, What Happens To Your IonQ Stock?",
-     "link": "https://www.trefis.com/stock/ionq/articles/632087/if-losses-keep-widening-what-happens-to-your-ionq-stock/2026-12-08?.tsrc=rss",
-     "published": "2026-12-08T12:19+00:00"
     }
    ]
   }

@@ -1,128 +1,128 @@
 {
- "updated_at": "2026-12-09T22:36:43Z",
+ "updated_at": "2026-12-10T09:39:49Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-09T22:36Z",
+   "fetched": "2026-12-10T09:39Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-09T22:36Z",
+   "fetched": "2026-12-10T09:39Z",
    "news": [
     {
-     "title": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
-     "published": "2026-12-09T21:41+00:00"
+     "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
+     "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
+     "published": "2026-12-10T08:53+00:00"
     },
     {
-     "title": "Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market",
-     "link": "https://www.tikr.com/blog/musk-calls-chinese-carmakers-super-good-byd-is-the-proof-in-teslas-own-market?ref=yahoofinance&tlnk=yf-261209-3hhx79qq&.tsrc=rss",
-     "published": "2026-12-09T21:35+00:00"
+     "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+     "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
+     "published": "2026-12-10T07:42+00:00"
     },
     {
-     "title": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
-     "link": "https://stocktwits.com/news-articles/markets/equity/rivian-s-d2-robotaxi-tackles-forgotten-phones-a-pain-point-uber-ceo-dara-khosrowshahi-raised-on-tesla-robotaxi-plans/cN5k748R9D3?.tsrc=rss",
-     "published": "2026-12-09T21:08+00:00"
+     "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+     "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
+     "published": "2026-12-10T05:03+00:00"
     },
     {
-     "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
-     "link": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
-     "published": "2026-12-09T20:42+00:00"
+     "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
+     "link": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
+     "published": "2026-12-10T03:33+00:00"
     },
     {
-     "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
-     "published": "2026-12-09T20:35+00:00"
+     "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-undervalued-031236719.html?.tsrc=rss",
+     "published": "2026-12-10T03:12+00:00"
     },
     {
-     "title": "As $105 Billion in SpaceX Shares Near Unlock, Elon Musk Defends His $856 Billion Fortune: 'I Don't Have a Trillion Actual Dollars'",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/105-billion-spacex-shares-near-203009629.html?.tsrc=rss",
-     "published": "2026-12-09T20:30+00:00"
+     "title": "SpaceX Is Buying Gas Turbines, Building Its Own Pipeline, and Ordering 4.3 Gigawatts of Fuel Cells. Is SpaceX Becoming a Power Company?",
+     "link": "https://www.fool.com/investing/2026/12/09/spacex-is-buying-gas-turbines-building-its-own-pipeline-and-ordering-43-gigawatts-of-fuel-cells-is-spacex-becoming-a-power-company/?.tsrc=rss",
+     "published": "2026-12-10T01:20+00:00"
     },
     {
-     "title": "Tesla (TSLA) Could Be 39% Below Fair Value On Merger Talks Collapse",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-39-below-201215296.html?.tsrc=rss",
-     "published": "2026-12-09T20:12+00:00"
+     "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
+     "link": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
+     "published": "2026-12-10T01:05+00:00"
     },
     {
-     "title": "Opinion: Musk Sees “Universal Epic Income in 5 to 10 Years.” Grok and Optimus Have to Deliver It First",
-     "link": "https://www.tikr.com/blog/opinion-musk-sees-universal-epic-income-in-5-to-10-years-grok-and-optimus-have-to-deliver-it-first?ref=yahoofinance&tlnk=yf-261209-5jmf7x5j&.tsrc=rss",
-     "published": "2026-12-09T20:09+00:00"
+     "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
+     "link": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
+     "published": "2026-12-10T00:25+00:00"
     },
     {
-     "title": "Rivian Just Lost Nearly $800 Million in Market Value in a Day Despite Unveiling a Robotaxi Built for Uber. Here’s What It Means for a 65-Year-Old With $100,000 in Rivian",
-     "link": "https://247wallst.com/investing/2026/12/09/rivian-just-lost-nearly-800-million-in-market-value-in-a-day-despite-unveiling-a-robotaxi-built-for-uber-heres-what-it-means-for-a-65-year-old-with-100000-in-rivian/?.tsrc=rss",
-     "published": "2026-12-09T19:55+00:00"
+     "title": "Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars)",
+     "link": "https://www.fool.com/investing/2026/12/09/prediction-tesla-stock-will-do-this-2027-hint-not-about-cars-spacex/?.tsrc=rss",
+     "published": "2026-12-09T22:43+00:00"
     },
     {
-     "title": "A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signaling EU Approval for Musk’s Self-Driving Tech. Here’s What’s Left of His $30,000 Gain",
-     "link": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-tesla-shares-at-335-just-watched-it-fall-3-despite-germany-signaling-eu-approval-for-musks-self-driving-tech-heres-whats-left-of-his-30000-gain/?.tsrc=rss",
-     "published": "2026-12-09T19:52+00:00"
+     "title": "Tesla Promised “More Parking Improvements Coming.” FSD 15.0.3 Is Raising the Bar",
+     "link": "https://www.tikr.com/blog/tesla-promised-more-parking-improvements-coming-fsd-15-0-3-is-raising-the-bar?ref=yahoofinance&tlnk=yf-261209-m9h97j26&.tsrc=rss",
+     "published": "2026-12-09T22:35+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-09T22:36Z",
+   "fetched": "2026-12-10T09:39Z",
    "news": [
     {
-     "title": "Salesforce (CRM) Unveiled Geminiforce For AI Workflows Across Enterprise Apps",
-     "link": "https://finance.yahoo.com/technology/ai/articles/salesforce-crm-unveiled-geminiforce-ai-221249261.html?.tsrc=rss",
-     "published": "2026-12-09T22:12+00:00"
+     "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+     "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
+     "published": "2026-12-10T08:15+00:00"
     },
     {
-     "title": "Alphabet (GOOGL) Lands First On Site Quantum Deal And Expands Drone Delivery",
-     "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-lands-first-quantum-220827797.html?.tsrc=rss",
-     "published": "2026-12-09T22:08+00:00"
+     "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
+     "published": "2026-12-10T08:12+00:00"
     },
     {
-     "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-     "link": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html?.tsrc=rss",
-     "published": "2026-12-09T22:05+00:00"
+     "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+     "link": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+     "published": "2026-12-10T07:38+00:00"
     },
     {
-     "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
-     "link": "https://finance.yahoo.com/video/googles-new-quantum-research-looks-very-bad-for-bitcoin-heres-why-215439309.html?.tsrc=rss",
-     "published": "2026-12-09T21:54+00:00"
+     "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
+     "published": "2026-12-10T05:25+00:00"
     },
     {
-     "title": "OpenAI's growth may be stalling, but AI chip rental prices keep climbing",
-     "link": "https://finance.yahoo.com/video/openais-growth-may-be-stalling-but-ai-chip-rental-prices-keep-climbing-214342929.html?.tsrc=rss",
-     "published": "2026-12-09T21:43+00:00"
+     "title": "Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",
+     "link": "https://www.fool.com/investing/2026/12/09/anthropic-is-public-but-its-still-losing-money-this-1-profitable-ai-stock-is-the-safer-way-to-play-2027/?.tsrc=rss",
+     "published": "2026-12-10T04:26+00:00"
     },
     {
-     "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
-     "link": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss",
-     "published": "2026-12-09T21:33+00:00"
+     "title": "Investors are bailing on Marvell, but its CEO isn't",
+     "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt?.tsrc=rss",
+     "published": "2026-12-10T02:03+00:00"
     },
     {
-     "title": "Strategy, Coinbase stocks rally on Google's new research",
-     "link": "https://www.thestreet.com/crypto/markets/strategy-coinbase-stocks-rally-on-googles-new-research?.tsrc=rss",
-     "published": "2026-12-09T21:29+00:00"
+     "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+     "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+     "published": "2026-12-10T01:26+00:00"
     },
     {
-     "title": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
-     "link": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
-     "published": "2026-12-09T21:24+00:00"
+     "title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
+     "link": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
+     "published": "2026-12-09T23:35+00:00"
     },
     {
-     "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
-     "link": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
-     "published": "2026-12-09T20:50+00:00"
+     "title": "Why Bitcoin Is Gaining Again",
+     "link": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss",
+     "published": "2026-12-09T23:28+00:00"
     },
     {
-     "title": "Google makes a bold move in the quantum computing race",
-     "link": "https://finance.yahoo.com/technology/ai/articles/google-makes-bold-move-quantum-204206028.html?.tsrc=rss",
-     "published": "2026-12-09T20:42+00:00"
+     "title": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
+     "link": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/?.tsrc=rss",
+     "published": "2026-12-09T23:00+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-09T22:36Z",
+   "fetched": "2026-12-10T09:39Z",
    "news": [
     {
      "title": "Can Redwire's Marine Corps Orders Strengthen Its Stalker UAS Business?",
@@ -178,8 +178,13 @@
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-09T22:36Z",
+   "fetched": "2026-12-10T09:39Z",
    "news": [
+    {
+     "title": "What IonQ (IONQ)ʼs Utah Quantum Hub Means For Shareholders",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-ionq-utah-quantum-hub-071243036.html?.tsrc=rss",
+     "published": "2026-12-10T07:12+00:00"
+    },
     {
      "title": "Google Quantum Computing Push Advances With MIT Deal. IBM On Deck.",
      "link": "https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/google-quantum-computing-push.html?.tsrc=rss",
@@ -224,11 +229,6 @@
      "title": "Google lands MIT as its first on-site quantum computing customer",
      "link": "https://finance.yahoo.com/technology/article/google-lands-mit-as-its-first-on-site-quantum-computing-customer-125504447.html?.tsrc=rss",
      "published": "2026-12-09T12:55+00:00"
-    },
-    {
-     "title": "One Sold-Out Quantum Breakthrough Could Propel IonQ Toward $70 Next Year",
-     "link": "https://247wallst.com/investing/2026/12/09/one-sold-out-quantum-breakthrough-could-propel-ionq-toward-70-next-year/?.tsrc=rss",
-     "published": "2026-12-09T12:15+00:00"
     }
    ]
   }

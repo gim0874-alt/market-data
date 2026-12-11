@@ -1,73 +1,113 @@
 {
- "updated_at": "2026-12-10T22:45:52Z",
+ "updated_at": "2026-12-11T09:25:22Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-10T22:45Z",
+   "fetched": "2026-12-11T09:25Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-10T22:45Z",
+   "fetched": "2026-12-11T09:25Z",
    "news": [
     {
-     "title": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html?.tsrc=rss",
-     "published": "2026-12-10T21:56+00:00"
+     "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+     "link": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss",
+     "published": "2026-12-11T04:17+00:00"
     },
     {
-     "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
-     "link": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss",
-     "published": "2026-12-10T21:39+00:00"
+     "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+     "link": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?.tsrc=rss",
+     "published": "2026-12-11T03:21+00:00"
     },
     {
-     "title": "Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December",
-     "link": "https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj&.tsrc=rss",
-     "published": "2026-12-10T21:06+00:00"
+     "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+     "link": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/?.tsrc=rss",
+     "published": "2026-12-11T03:20+00:00"
     },
     {
-     "title": "How the Fed just crushed the stock market",
-     "link": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
-     "published": "2026-12-10T20:29+00:00"
+     "title": "What Makes Tesla (TSLA) a Compelling “Trillion Dollar” Company as we Enter 2027?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/makes-tesla-tsla-compelling-trillion-025524881.html?.tsrc=rss",
+     "published": "2026-12-11T02:55+00:00"
     },
     {
-     "title": "Musk Says Tesla Is Building Optimus “in Our Image.” To the Robots, “We Are the Gods”",
-     "link": "https://www.tikr.com/blog/musk-says-tesla-is-building-optimus-in-our-image-to-the-robots-we-are-the-gods?ref=yahoofinance&tlnk=yf-261210-54v3m82g&.tsrc=rss",
-     "published": "2026-12-10T19:50+00:00"
+     "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+     "link": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US?.tsrc=rss",
+     "published": "2026-12-11T02:47+00:00"
     },
     {
-     "title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
-     "published": "2026-12-10T19:34+00:00"
+     "title": "Musk Says Tesla Is Worth “1,000 Times” Its IPO Value. With the SpaceX Deal Dead, Here’s What It Must Earn",
+     "link": "https://www.tikr.com/blog/musk-says-tesla-is-worth-1000-times-its-ipo-value-with-the-spacex-deal-dead-heres-what-it-must-earn?ref=yahoofinance&tlnk=yf-261210-5382fxj9&.tsrc=rss",
+     "published": "2026-12-11T01:47+00:00"
     },
     {
-     "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html?.tsrc=rss",
-     "published": "2026-12-10T19:30+00:00"
+     "title": "He Claimed Social Security at 62 So He’d Never Have to Sell the Stock That Made Him a Millionaire. Now Wall Street Is Turning on It, and He Has 5 Months Left to Undo a $187,200 Mistake",
+     "link": "https://247wallst.com/personal-finance/social-security/2026/12/10/he-claimed-social-security-at-62-so-hed-never-have-to-sell-the-stock-that-made-him-a-millionaire-now-wall-street-is-turning-on-it-and-he-has-5-months-left-to-undo-a-187200-mistake/?.tsrc=rss",
+     "published": "2026-12-11T00:05+00:00"
     },
     {
-     "title": "Rivian Takes Aim at Tesla With Self-Driving Push",
-     "link": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html?.tsrc=rss",
-     "published": "2026-12-10T19:21+00:00"
+     "title": "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/gary-black-cites-warren-buffett-233013028.html?.tsrc=rss",
+     "published": "2026-12-10T23:30+00:00"
     },
     {
-     "title": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
-     "link": "https://www.tikr.com/blog/musk-says-tesla-plans-a-driverless-model-y-for-six-or-seven-with-no-steering-wheel-cybercab-seats-two?ref=yahoofinance&tlnk=yf-261210-hj86pr7c&.tsrc=rss",
-     "published": "2026-12-10T18:50+00:00"
+     "title": "Can Elon Musk Still Earn His $1 Trillion Tesla Payday? Here's What Prediction Markets Say",
+     "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64063555/musk-tesla-payday-spacex-merger?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+     "published": "2026-12-10T23:30+00:00"
     },
     {
-     "title": "Tesla’s Robotaxi Says Miami “Cybercab Rides Start” Dec. 10. Its First Cybercab City Outside Texas Should Worry Uber",
-     "link": "https://www.tikr.com/blog/teslas-robotaxi-says-miami-cybercab-rides-start-dec-10-its-first-cybercab-city-outside-texas-should-worry-uber?ref=yahoofinance&tlnk=yf-261210-7xr4c3f2&.tsrc=rss",
-     "published": "2026-12-10T18:39+00:00"
+     "title": "Rivian's $50 monthly bet sends a strong message to Tesla",
+     "link": "https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss",
+     "published": "2026-12-10T23:07+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-10T22:45Z",
+   "fetched": "2026-12-11T09:25Z",
    "news": [
+    {
+     "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html?.tsrc=rss",
+     "published": "2026-12-11T06:23+00:00"
+    },
+    {
+     "title": "'Broke This Promise': Google Engineer Quits After 14 Years Over Abandoned Pledge on AI Weapons Ban",
+     "link": "https://finance.yahoo.com/technology/ai/articles/broke-promise-google-engineer-quits-045855684.html?.tsrc=rss",
+     "published": "2026-12-11T04:58+00:00"
+    },
+    {
+     "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
+     "published": "2026-12-11T02:45+00:00"
+    },
+    {
+     "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
+     "link": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them?.tsrc=rss",
+     "published": "2026-12-11T01:24+00:00"
+    },
+    {
+     "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+     "published": "2026-12-11T01:23+00:00"
+    },
+    {
+     "title": "Microsoft Is Down 8% in a Year. Is It Time to Sell, or Load Up?",
+     "link": "https://www.tikr.com/blog/microsoft-is-down-8-in-a-year-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261211-7p556c4m&.tsrc=rss",
+     "published": "2026-12-11T01:12+00:00"
+    },
+    {
+     "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+     "link": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss",
+     "published": "2026-12-10T22:53+00:00"
+    },
+    {
+     "title": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214505524.html?.tsrc=rss",
+     "published": "2026-12-10T21:45+00:00"
+    },
     {
      "title": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
      "link": "https://www.tikr.com/blog/terawulf-sinks-9-applied-digital-down-11-as-nvidia-flags-funding-risks-for-neocloud-partners?ref=yahoofinance&tlnk=yf-261210-mrcj56hr&.tsrc=rss",
@@ -77,53 +117,18 @@
      "title": "Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans",
      "link": "https://finance.yahoo.com/video/googles-smart-glasses-worthy-rival-214053598.html?.tsrc=rss",
      "published": "2026-12-10T21:40+00:00"
-    },
-    {
-     "title": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
-     "link": "https://finance.yahoo.com/media-advertising/articles/reddit-rddt-human-content-could-213100178.html?.tsrc=rss",
-     "published": "2026-12-10T21:31+00:00"
-    },
-    {
-     "title": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google Search, Including AI Mode and the Gemini App",
-     "link": "https://finance.yahoo.com/technology/ai/articles/commerce-enables-bigcommerce-merchants-integrate-210500437.html?.tsrc=rss",
-     "published": "2026-12-10T21:05+00:00"
-    },
-    {
-     "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-     "link": "https://www.tikr.com/blog/strategy-sinks-8-as-hawkish-fed-erases-bitcoins-quantum-rally-gundlach-says-bitcoin-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-qr5chj4x&.tsrc=rss",
-     "published": "2026-12-10T20:46+00:00"
-    },
-    {
-     "title": "How the Fed just crushed the stock market",
-     "link": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
-     "published": "2026-12-10T20:29+00:00"
-    },
-    {
-     "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
-     "link": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
-     "published": "2026-12-10T20:23+00:00"
-    },
-    {
-     "title": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds “The Most Endangered”",
-     "link": "https://www.tikr.com/blog/coreweave-sinks-5-as-nvidia-flags-neocloud-financing-delays-cramer-calls-neoclouds-the-most-endangered?ref=yahoofinance&tlnk=yf-261210-7r2gjfwf&.tsrc=rss",
-     "published": "2026-12-10T20:16+00:00"
-    },
-    {
-     "title": "Anthropic CEO Lands TIME Honor as Wall Street Eyes Next Move",
-     "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-lands-time-honor-200853172.html?.tsrc=rss",
-     "published": "2026-12-10T20:08+00:00"
-    },
-    {
-     "title": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
-     "link": "https://247wallst.com/investing/2026/12/10/jefferies-sheila-kahyaoglu-has-a-210-target-on-spacex-the-stock-is-down-14-since-its-june-debut-and-her-case-rests-on-the-ai-buildout/?.tsrc=rss",
-     "published": "2026-12-10T20:02+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-10T22:45Z",
+   "fetched": "2026-12-11T09:25Z",
    "news": [
+    {
+     "title": "Planet Labs PBC Q3 Earnings Call Highlights",
+     "link": "https://www.marketbeat.com/instant-alerts/transcript-planet-labs-pbc-q3-earnings-call-highlights-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "published": "2026-12-11T01:12+00:00"
+    },
     {
      "title": "2 Small-Cap Space Stocks That Could Be the Next Rocket Lab",
      "link": "https://www.fool.com/investing/2026/12/10/2-small-cap-space-stocks-that-could-be-the-next-rocket-lab/?.tsrc=rss",
@@ -168,18 +173,18 @@
      "title": "Redwire Awarded Follow-On Orders to Modernize and Sustain Stalker UAS Capability Across Existing Marine Corps Fleet",
      "link": "https://finance.yahoo.com/technology/articles/redwire-awarded-orders-modernize-sustain-120000829.html?.tsrc=rss",
      "published": "2026-12-03T12:00+00:00"
-    },
-    {
-     "title": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
-     "link": "https://www.fool.com/coverage/better-buy/2026/12/02/redwire-vs-rocket-lab-which-space-infrastructure-is-a-better-buy-for-2027/?.tsrc=rss",
-     "published": "2026-12-02T22:50+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-10T22:45Z",
+   "fetched": "2026-12-11T09:25Z",
    "news": [
+    {
+     "title": "IonQ and Notch Compute sign multi-year quantum deal for Utah",
+     "link": "https://www.verdict.co.uk/ionq-notch-compute-deal-utah/?.tsrc=rss",
+     "published": "2026-12-11T08:53+00:00"
+    },
     {
      "title": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM’s Quantum Day",
      "link": "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day?ref=yahoofinance&tlnk=yf-261210-hc96m5v6&.tsrc=rss",
@@ -224,11 +229,6 @@
      "title": "After Plummeting 27%, Is IonQ Stock a Buy Heading Into 2027?",
      "link": "https://www.fool.com/investing/2026/12/10/after-plummeting-27-is-ionq-stock-a-buy-heading-into-2027/?.tsrc=rss",
      "published": "2026-12-10T10:40+00:00"
-    },
-    {
-     "title": "What IonQ (IONQ)ʼs Utah Quantum Hub Means For Shareholders",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-ionq-utah-quantum-hub-071243036.html?.tsrc=rss",
-     "published": "2026-12-10T07:12+00:00"
     }
    ]
   }

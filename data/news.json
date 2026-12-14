@@ -1,129 +1,134 @@
 {
- "updated_at": "2026-12-14T09:57:13Z",
+ "updated_at": "2026-12-14T22:44:08Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-14T09:57Z",
+   "fetched": "2026-12-14T22:44Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-14T09:57Z",
+   "fetched": "2026-12-14T22:44Z",
    "news": [
     {
-     "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
-     "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-tesla-rival-byd-advantaged-carmaker-tremendous-upside-top-hk-bet/cN5vnBuR9CF?.tsrc=rss",
-     "published": "2026-12-14T07:38+00:00"
+     "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?.tsrc=rss",
+     "published": "2026-12-14T22:14+00:00"
     },
     {
-     "title": "Elon Musk Agrees ‘Universal Epic Income’ Means Everyone Lives Better Than John D. Rockefeller as the Cost of a Great Life Drops Close to Zero",
-     "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-agrees-universal-epic-023005691.html?.tsrc=rss",
-     "published": "2026-12-14T02:30+00:00"
+     "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+     "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
+     "published": "2026-12-14T22:06+00:00"
     },
     {
-     "title": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
-     "link": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/?.tsrc=rss",
-     "published": "2026-12-14T02:20+00:00"
+     "title": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
+     "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-frames-robotaxi-use-as-cheaper-alternative-to-vehicle-ownership-even-as-tesla-eyes-selling-its-cybercabs/cN5wIM1R96x?.tsrc=rss",
+     "published": "2026-12-14T21:04+00:00"
     },
     {
-     "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-     "link": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss",
-     "published": "2026-12-14T02:04+00:00"
+     "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
+     "link": "https://finance.yahoo.com/m/7fc0681f-5f91-3a69-a2ae-525a7c3fb35d/tesla-hikes-prices-of-model.html?.tsrc=rss",
+     "published": "2026-12-14T21:02+00:00"
     },
     {
-     "title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
-     "published": "2026-12-14T00:36+00:00"
+     "title": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump",
+     "link": "https://finance.yahoo.com/m/ebb3e580-feb6-3f92-88bb-f6abd82eef85/tesla-sets-up-supercharger.html?.tsrc=rss",
+     "published": "2026-12-14T21:01+00:00"
     },
     {
-     "title": "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
-     "link": "https://www.tikr.com/blog/is-wells-fargo-wrong-to-give-up-on-uber-wall-street-still-sees-97?ref=yahoofinance&tlnk=yf-261213-5342f3qw&.tsrc=rss",
-     "published": "2026-12-13T22:51+00:00"
+     "title": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own?",
+     "link": "https://www.fool.com/investing/2026/12/14/elon-musk-calls-nvidia-s-chips-the-best-so-why-is-he-building-his-own/?.tsrc=rss",
+     "published": "2026-12-14T20:51+00:00"
     },
     {
-     "title": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
-     "link": "https://www.fool.com/investing/2026/12/13/3-bold-predictions-for-tesla-and-spacex-in-2027-including-whether-they-finally-merge/?.tsrc=rss",
-     "published": "2026-12-13T22:20+00:00"
+     "title": "‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
+     "link": "https://247wallst.com/investing/2026/12/14/tesla-makes-great-cars-says-elon-musk-the-stock-just-climbed-4-but-its-still-down-11-in-a-week-after-the-spacex-merger-talks-collapsed/?.tsrc=rss",
+     "published": "2026-12-14T20:02+00:00"
     },
     {
-     "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
-     "link": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/?.tsrc=rss",
-     "published": "2026-12-13T22:10+00:00"
+     "title": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
+     "link": "https://www.tikr.com/blog/tesla-soars-5-on-fsd-expansion-musk-says-ai4-cars-are-capable-of-being-a-robotaxi?ref=yahoofinance&tlnk=yf-261214-2hcjfhwr&.tsrc=rss",
+     "published": "2026-12-14T19:46+00:00"
     },
     {
-     "title": "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
-     "link": "https://www.tikr.com/blog/opinion-musk-does-not-earn-his-cost-of-capital-per-george-noble-teslas-returns-will-decide-whos-right?ref=yahoofinance&tlnk=yf-261213-79gx9cw8&.tsrc=rss",
-     "published": "2026-12-13T21:35+00:00"
+     "title": "Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the Cars",
+     "link": "https://www.tikr.com/blog/musk-owning-a-car-will-be-a-choice-jpmorgans-319-billion-robotaxi-case-needs-tesla-to-own-the-cars?ref=yahoofinance&tlnk=yf-261214-jw3m2jfv&.tsrc=rss",
+     "published": "2026-12-14T19:36+00:00"
     },
     {
-     "title": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
-     "link": "https://www.thestreet.com/investing/stocks/elon-musk-jpmorgan-blunt-signal-micron-stock-investors?.tsrc=rss",
-     "published": "2026-12-13T21:33+00:00"
+     "title": "Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities",
+     "link": "https://247wallst.com/investing/2026/12/14/wells-fargos-ken-gawrelski-just-cut-his-spacex-target-to-240-the-stock-is-up-11-in-a-week-anyway-as-goldman-sachs-sees-trillion-dollar-opportunities/?.tsrc=rss",
+     "published": "2026-12-14T18:52+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-14T09:57Z",
+   "fetched": "2026-12-14T22:44Z",
    "news": [
     {
-     "title": "In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million",
-     "link": "https://247wallst.com/investing/2026/12/14/in-1998-jeff-bezos-wrote-a-250000-check-to-two-stanford-students-their-names-were-larry-page-and-sergey-brin-by-2004-bezos-google-stock-was-worth-280-million/?.tsrc=rss",
-     "published": "2026-12-14T09:24+00:00"
+     "title": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
+     "link": "https://finance.yahoo.com/video/everything-has-a-trade-off--quiet-data-centers-may-come-at-a-cost-to-communities-221018594.html?.tsrc=rss",
+     "published": "2026-12-14T22:10+00:00"
     },
     {
-     "title": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
-     "link": "https://stocktwits.com/news-articles/markets/equity/google-reportedly-keeps-next-gen-ai-chips-in-house-cathie-wood-says-ai-agents-put-google-search-in-harm-s-way/cN5vN34R9Cl?.tsrc=rss",
-     "published": "2026-12-14T06:56+00:00"
+     "title": "Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge",
+     "link": "https://finance.yahoo.com/technology/articles/oracle-second-quarter-results-top-220003869.html?.tsrc=rss",
+     "published": "2026-12-14T22:00+00:00"
     },
     {
-     "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
-     "link": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
-     "published": "2026-12-14T05:27+00:00"
+     "title": "Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock",
+     "link": "https://247wallst.com/investing/2026/12/14/billionaires-laura-and-john-arnolds-foundation-reported-a-345-million-13f-portfolio-up-4-5-with-just-5-positions-and-alphabet-as-its-biggest-stock/?.tsrc=rss",
+     "published": "2026-12-14T21:56+00:00"
     },
     {
-     "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
-     "published": "2026-12-14T03:02+00:00"
+     "title": "Oracle stock climbs as Q2 earnings and revenue top estimates",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-climbs-q2-earnings-215354095.html?.tsrc=rss",
+     "published": "2026-12-14T21:53+00:00"
     },
     {
-     "title": "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
-     "published": "2026-12-14T01:08+00:00"
+     "title": "Oracle Smashes Earnings, Bleeds Cash",
+     "link": "https://app.moby.co/home/news/news-oracle-smashes-earnings-bleeds-cash?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+     "published": "2026-12-14T21:47+00:00"
     },
     {
-     "title": "Australia Cyberassault Escalates With Origin Hack and More Leaks",
-     "link": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html?.tsrc=rss",
-     "published": "2026-12-13T23:23+00:00"
+     "title": "Oracle revenue tops $22B as cloud results beat Q2 estimates",
+     "link": "https://finance.yahoo.com/video/oracle-revenue-tops-22b-as-cloud-results-beat-q2-estimates-214257193.html?.tsrc=rss",
+     "published": "2026-12-14T21:42+00:00"
     },
     {
-     "title": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
-     "link": "https://www.tikr.com/blog/terawulf-wins-from-nscales-anthropic-pause-its-19-billion-lease-has-a-backstop?ref=yahoofinance&tlnk=yf-261213-q2mq7pwc&.tsrc=rss",
-     "published": "2026-12-13T22:20+00:00"
+     "title": "Adlyse Expands Paid Media Automation With Agentic AI for Cross-Channel Advertising",
+     "link": "https://finance.yahoo.com/media-advertising/articles/adlyse-expands-paid-media-automation-214100408.html?.tsrc=rss",
+     "published": "2026-12-14T21:41+00:00"
     },
     {
-     "title": "Can Sergey Brin's Ex-Wife Get $33.5M for Their Malibu Home? Median Prices There Just Fell Nearly 30%",
-     "link": "https://finance.yahoo.com/real-estate/articles/sergey-brins-ex-wife-33-210007744.html?.tsrc=rss",
-     "published": "2026-12-13T21:00+00:00"
+     "title": "Oracle beats quarterly forecasts as cloud infrastructure revenue surges",
+     "link": "https://www.proactiveinvestors.com/companies/news/1103523/oracle-beats-quarterly-forecasts-as-cloud-infrastructure-revenue-surges-1103523.html?.tsrc=rss",
+     "published": "2026-12-14T21:39+00:00"
     },
     {
-     "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
-     "link": "https://www.tikr.com/blog/opinion-alphabet-will-do-a-much-better-job-to-monetize-per-michael-nathanson-meta-holders-take-note?ref=yahoofinance&tlnk=yf-261213-x2j9gqqr&.tsrc=rss",
-     "published": "2026-12-13T17:52+00:00"
+     "title": "JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-picks-top-3-magnificent-213000350.html?.tsrc=rss",
+     "published": "2026-12-14T21:30+00:00"
     },
     {
-     "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
-     "link": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
-     "published": "2026-12-13T17:47+00:00"
+     "title": "Cloudflare Will Continue To Win For Investors",
+     "link": "https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/?.tsrc=rss",
+     "published": "2026-12-14T21:25+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-14T09:57Z",
+   "fetched": "2026-12-14T22:44Z",
    "news": [
+    {
+     "title": "Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here",
+     "link": "https://www.tikr.com/blog/redwire-lost-18-in-a-month-roth-sees-137-upside-from-here?ref=yahoofinance&tlnk=yf-261214-9m5vr5pw&.tsrc=rss",
+     "published": "2026-12-14T18:32+00:00"
+    },
     {
      "title": "Planet Labs PBC Q3 Earnings Call Highlights",
      "link": "https://www.marketbeat.com/instant-alerts/transcript-planet-labs-pbc-q3-earnings-call-highlights-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
@@ -168,18 +173,33 @@
      "title": "Why Is Redwire Corporation (RDW) Up 18.6% Since Last Earnings Report?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/why-redwire-corporation-rdw-18-153026166.html?.tsrc=rss",
      "published": "2026-12-04T15:30+00:00"
-    },
-    {
-     "title": "Redwire Awarded Follow-On Orders to Modernize and Sustain Stalker UAS Capability Across Existing Marine Corps Fleet",
-     "link": "https://finance.yahoo.com/technology/articles/redwire-awarded-orders-modernize-sustain-120000829.html?.tsrc=rss",
-     "published": "2026-12-03T12:00+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-14T09:57Z",
+   "fetched": "2026-12-14T22:44Z",
    "news": [
+    {
+     "title": "IonQ (IONQ) Ranked No. 67 On The 2026 Technology Fast 500",
+     "link": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-ranked-no-67-190852484.html?.tsrc=rss",
+     "published": "2026-12-14T19:08+00:00"
+    },
+    {
+     "title": "IonQ Ranks 67th on 2026 Deloitte Technology Fast 500 Following 1,068% Revenue Growth Over Three Years",
+     "link": "https://investorshub.advfn.com/market-news/article/41822/ionq-ranks-67th-on-2026-deloitte-technology-fast-500-following-1068-revenue-growth-over-three-years?.tsrc=rss",
+     "published": "2026-12-14T16:24+00:00"
+    },
+    {
+     "title": "Rigetti Signs UK Contract to Advance Quantum Computing Roadmap",
+     "link": "https://finance.yahoo.com/technology/ai/articles/rigetti-signs-uk-contract-advance-161200046.html?.tsrc=rss",
+     "published": "2026-12-14T16:12+00:00"
+    },
+    {
+     "title": "IonQ Ranks No. 67 on 2026 Deloitte Technology Fast 500™, Growing Revenue More Than 1,000% in 3 Years",
+     "link": "https://finance.yahoo.com/technology/articles/ionq-ranks-no-67-2026-120500331.html?.tsrc=rss",
+     "published": "2026-12-14T12:05+00:00"
+    },
     {
      "title": "Forget Rigetti Computing: These 2 Quantum Stocks Offer Far Better Risk-Reward Profiles Right Now",
      "link": "https://www.fool.com/investing/2026/12/13/forget-rigetti-computing-these-2-quantum-stocks-offer-far-better-risk-reward-profiles-right-now/?.tsrc=rss",
@@ -209,26 +229,6 @@
      "title": "IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce?",
      "link": "https://www.tikr.com/blog/ionq-is-down-35-in-2026-but-expects-nearly-4x-the-revenue-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261212-8wc8cgwx&.tsrc=rss",
      "published": "2026-12-12T09:37+00:00"
-    },
-    {
-     "title": "IonQ Lands a £12.9 Million UK Deal. A 22% Gross Margin Is the Bigger Problem",
-     "link": "https://www.tikr.com/blog/ionq-lands-a-12-9-million-uk-deal-a-22-gross-margin-is-the-bigger-problem?ref=yahoofinance&tlnk=yf-261211-8gh2w5w2&.tsrc=rss",
-     "published": "2026-12-11T20:59+00:00"
-    },
-    {
-     "title": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note",
-     "link": "https://www.tikr.com/blog/ibms-ceo-calls-30-billion-of-quantum-revenue-likely-a-conservative-number-ionq-and-rigetti-should-take-note?ref=yahoofinance&tlnk=yf-261211-7v4g29wr&.tsrc=rss",
-     "published": "2026-12-11T20:12+00:00"
-    },
-    {
-     "title": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM’s Push to Make Quantum Mainstream",
-     "link": "https://247wallst.com/investing/2026/12/11/ionq-falls-4-and-is-down-17-in-a-week-despite-a-new-buy-rating-from-canaccord-and-ibms-push-to-make-quantum-mainstream/?.tsrc=rss",
-     "published": "2026-12-11T20:06+00:00"
-    },
-    {
-     "title": "QBTS Rallies in December: 3 Reasons to Buy D-Wave Stock for 2027",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/qbts-rallies-december-3-reasons-190000343.html?.tsrc=rss",
-     "published": "2026-12-11T19:00+00:00"
     }
    ]
   }

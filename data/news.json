@@ -1,26 +1,46 @@
 {
- "updated_at": "2026-12-14T22:44:08Z",
+ "updated_at": "2026-12-15T09:36:33Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-14T22:44Z",
+   "fetched": "2026-12-15T09:36Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-14T22:44Z",
+   "fetched": "2026-12-15T09:36Z",
    "news": [
     {
-     "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?.tsrc=rss",
-     "published": "2026-12-14T22:14+00:00"
+     "title": "Elon Musk loves Reality View, but the feature he promised is late",
+     "link": "https://www.thestreet.com/automotive/elon-musk-loves-reality-view-but-the-feature-he-promised-is-late?.tsrc=rss",
+     "published": "2026-12-15T04:07+00:00"
+    },
+    {
+     "title": "‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges",
+     "link": "https://finance.yahoo.com/economy/policy/articles/things-review-texas-democrats-reportedly-040504038.html?.tsrc=rss",
+     "published": "2026-12-15T04:05+00:00"
     },
     {
      "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
      "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
-     "published": "2026-12-14T22:06+00:00"
+     "published": "2026-12-15T03:26+00:00"
+    },
+    {
+     "title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html?.tsrc=rss",
+     "published": "2026-12-15T00:12+00:00"
+    },
+    {
+     "title": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+     "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss",
+     "published": "2026-12-14T22:44+00:00"
+    },
+    {
+     "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/?.tsrc=rss",
+     "published": "2026-12-14T22:14+00:00"
     },
     {
      "title": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
@@ -41,88 +61,68 @@
      "title": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own?",
      "link": "https://www.fool.com/investing/2026/12/14/elon-musk-calls-nvidia-s-chips-the-best-so-why-is-he-building-his-own/?.tsrc=rss",
      "published": "2026-12-14T20:51+00:00"
-    },
-    {
-     "title": "‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
-     "link": "https://247wallst.com/investing/2026/12/14/tesla-makes-great-cars-says-elon-musk-the-stock-just-climbed-4-but-its-still-down-11-in-a-week-after-the-spacex-merger-talks-collapsed/?.tsrc=rss",
-     "published": "2026-12-14T20:02+00:00"
-    },
-    {
-     "title": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
-     "link": "https://www.tikr.com/blog/tesla-soars-5-on-fsd-expansion-musk-says-ai4-cars-are-capable-of-being-a-robotaxi?ref=yahoofinance&tlnk=yf-261214-2hcjfhwr&.tsrc=rss",
-     "published": "2026-12-14T19:46+00:00"
-    },
-    {
-     "title": "Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the Cars",
-     "link": "https://www.tikr.com/blog/musk-owning-a-car-will-be-a-choice-jpmorgans-319-billion-robotaxi-case-needs-tesla-to-own-the-cars?ref=yahoofinance&tlnk=yf-261214-jw3m2jfv&.tsrc=rss",
-     "published": "2026-12-14T19:36+00:00"
-    },
-    {
-     "title": "Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities",
-     "link": "https://247wallst.com/investing/2026/12/14/wells-fargos-ken-gawrelski-just-cut-his-spacex-target-to-240-the-stock-is-up-11-in-a-week-anyway-as-goldman-sachs-sees-trillion-dollar-opportunities/?.tsrc=rss",
-     "published": "2026-12-14T18:52+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-14T22:44Z",
+   "fetched": "2026-12-15T09:36Z",
    "news": [
     {
-     "title": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
-     "link": "https://finance.yahoo.com/video/everything-has-a-trade-off--quiet-data-centers-may-come-at-a-cost-to-communities-221018594.html?.tsrc=rss",
-     "published": "2026-12-14T22:10+00:00"
+     "title": "Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.",
+     "link": "https://www.fool.com/investing/2026/12/15/googles-quantum-ai-researchers-just-outlined-a-new-attack-scenario-for-bitcoin-heres-what-theyre-not-telling-you/?.tsrc=rss",
+     "published": "2026-12-15T09:20+00:00"
     },
     {
-     "title": "Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge",
-     "link": "https://finance.yahoo.com/technology/articles/oracle-second-quarter-results-top-220003869.html?.tsrc=rss",
-     "published": "2026-12-14T22:00+00:00"
+     "title": "OpenAI enlists Chinese ad agencies to attract overseas advertisers before 2027 IPO",
+     "link": "https://www.proactiveinvestors.com/companies/news/1103562/openai-enlists-chinese-ad-agencies-to-attract-overseas-advertisers-before-2027-ipo-1103562.html?.tsrc=rss",
+     "published": "2026-12-15T09:00+00:00"
     },
     {
-     "title": "Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock",
-     "link": "https://247wallst.com/investing/2026/12/14/billionaires-laura-and-john-arnolds-foundation-reported-a-345-million-13f-portfolio-up-4-5-with-just-5-positions-and-alphabet-as-its-biggest-stock/?.tsrc=rss",
-     "published": "2026-12-14T21:56+00:00"
+     "title": "Is the AI IPO Boom Fading? OpenAI and DeepSeek Will Test It in 2027",
+     "link": "https://beincrypto.com/openai-ipo-wary-ai-investors/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "published": "2026-12-15T08:29+00:00"
     },
     {
-     "title": "Oracle stock climbs as Q2 earnings and revenue top estimates",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-climbs-q2-earnings-215354095.html?.tsrc=rss",
-     "published": "2026-12-14T21:53+00:00"
+     "title": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
+     "link": "https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss",
+     "published": "2026-12-15T05:58+00:00"
     },
     {
-     "title": "Oracle Smashes Earnings, Bleeds Cash",
-     "link": "https://app.moby.co/home/news/news-oracle-smashes-earnings-bleeds-cash?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-     "published": "2026-12-14T21:47+00:00"
+     "title": "Magnite Sees Flat DV+ in 2027, With Google Remedies and OpenAI as Potential Upside",
+     "link": "https://www.marketbeat.com/instant-alerts/event-magnite-sees-flat-dv-in-2027-with-google-remedies-and-openai-as-potential-upside-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "published": "2026-12-15T05:12+00:00"
     },
     {
-     "title": "Oracle revenue tops $22B as cloud results beat Q2 estimates",
-     "link": "https://finance.yahoo.com/video/oracle-revenue-tops-22b-as-cloud-results-beat-q2-estimates-214257193.html?.tsrc=rss",
-     "published": "2026-12-14T21:42+00:00"
+     "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+     "link": "https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss",
+     "published": "2026-12-15T04:30+00:00"
     },
     {
-     "title": "Adlyse Expands Paid Media Automation With Agentic AI for Cross-Channel Advertising",
-     "link": "https://finance.yahoo.com/media-advertising/articles/adlyse-expands-paid-media-automation-214100408.html?.tsrc=rss",
-     "published": "2026-12-14T21:41+00:00"
+     "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+     "link": "https://finance.yahoo.com/media-advertising/articles/openai-taps-chinese-ad-firms-040003128.html?.tsrc=rss",
+     "published": "2026-12-15T04:00+00:00"
     },
     {
-     "title": "Oracle beats quarterly forecasts as cloud infrastructure revenue surges",
-     "link": "https://www.proactiveinvestors.com/companies/news/1103523/oracle-beats-quarterly-forecasts-as-cloud-infrastructure-revenue-surges-1103523.html?.tsrc=rss",
-     "published": "2026-12-14T21:39+00:00"
+     "title": "Australia Hit by Wave of Cyberattacks",
+     "link": "https://finance.yahoo.com/video/australia-hit-wave-cyberattacks-035800321.html?.tsrc=rss",
+     "published": "2026-12-15T03:58+00:00"
     },
     {
-     "title": "JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-picks-top-3-magnificent-213000350.html?.tsrc=rss",
-     "published": "2026-12-14T21:30+00:00"
+     "title": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
+     "link": "https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html?.tsrc=rss",
+     "published": "2026-12-15T03:05+00:00"
     },
     {
-     "title": "Cloudflare Will Continue To Win For Investors",
-     "link": "https://247wallst.com/videos/cloudflare-will-continue-to-win-for-investors/?.tsrc=rss",
-     "published": "2026-12-14T21:25+00:00"
+     "title": "Wall Street makes bold call on Anthropic stock after 46% rally",
+     "link": "https://www.thestreet.com/investing/wall-street-bullish-on-anthropic-stock-after-46-percent-rally?.tsrc=rss",
+     "published": "2026-12-15T02:17+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-14T22:44Z",
+   "fetched": "2026-12-15T09:36Z",
    "news": [
     {
      "title": "Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here",
@@ -178,8 +178,13 @@
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-14T22:44Z",
+   "fetched": "2026-12-15T09:36Z",
    "news": [
+    {
+     "title": "IonQ (IONQ) Expands Beyond Quantum Computing With a Growing Security Business",
+     "link": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-beyond-quantum-015133194.html?.tsrc=rss",
+     "published": "2026-12-15T01:51+00:00"
+    },
     {
      "title": "IonQ (IONQ) Ranked No. 67 On The 2026 Technology Fast 500",
      "link": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-ranked-no-67-190852484.html?.tsrc=rss",
@@ -224,11 +229,6 @@
      "title": "IBM Sees “$30 Billion in Annual Quantum Revenue” Potential Within a Decade. IonQ’s Lead Faces a Giant",
      "link": "https://www.tikr.com/blog/ibm-sees-30-billion-in-annual-quantum-revenue-potential-within-a-decade-ionqs-lead-faces-a-giant?ref=yahoofinance&tlnk=yf-261212-vcrh3mw9&.tsrc=rss",
      "published": "2026-12-12T13:50+00:00"
-    },
-    {
-     "title": "IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce?",
-     "link": "https://www.tikr.com/blog/ionq-is-down-35-in-2026-but-expects-nearly-4x-the-revenue-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261212-8wc8cgwx&.tsrc=rss",
-     "published": "2026-12-12T09:37+00:00"
     }
    ]
   }

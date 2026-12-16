@@ -1,17 +1,32 @@
 {
- "updated_at": "2026-12-15T22:45:18Z",
+ "updated_at": "2026-12-16T08:23:21Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-15T22:45Z",
+   "fetched": "2026-12-16T08:23Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-15T22:45Z",
+   "fetched": "2026-12-16T08:23Z",
    "news": [
+    {
+     "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+     "link": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/?.tsrc=rss",
+     "published": "2026-12-16T01:11+00:00"
+    },
+    {
+     "title": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
+     "link": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g&.tsrc=rss",
+     "published": "2026-12-15T22:39+00:00"
+    },
+    {
+     "title": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html?.tsrc=rss",
+     "published": "2026-12-15T21:45+00:00"
+    },
     {
      "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
      "link": "https://finance.yahoo.com/m/97a401b5-e9ba-3118-be24-f8310a8ba170/oracle%2C-nvidia%2C-anthropic%2C.html?.tsrc=rss",
@@ -46,84 +61,74 @@
      "title": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-ceo-elon-musk-eyes-fsd-approval-in-uk-by-q1-2027-after-eu-greenlight/cN5yXA7RabD?.tsrc=rss",
      "published": "2026-12-15T20:19+00:00"
-    },
-    {
-     "title": "General Motors Promotes Sterling Anderson to President",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-promotes-sterling-anderson-201126265.html?.tsrc=rss",
-     "published": "2026-12-15T20:11+00:00"
-    },
-    {
-     "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
-     "link": "https://finance.yahoo.com/technology/articles/tesla-gets-approval-cars-hands-193913227.html?.tsrc=rss",
-     "published": "2026-12-15T19:39+00:00"
-    },
-    {
-     "title": "Tesla’s Self-Driving Win in Europe Is a Big Win for the Stock",
-     "link": "https://finance.yahoo.com/m/62d54d88-d520-38c5-8bcf-21bbdb2bebbe/tesla%E2%80%99s-self-driving-win-in.html?.tsrc=rss",
-     "published": "2026-12-15T19:08+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-15T22:45Z",
+   "fetched": "2026-12-16T08:23Z",
    "news": [
     {
-     "title": "Beyond Record IPOs: IFR’s US Editor Stephen Lacey, Live at NYSE",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-record-ipos-ifr-us-222844413.html?.tsrc=rss",
-     "published": "2026-12-15T22:28+00:00"
+     "title": "Caught Out By TeraWulf's Fall? Here's What Bears Saw",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/caught-terawulfs-fall-heres-bears-061041751.html?.tsrc=rss",
+     "published": "2026-12-16T06:10+00:00"
     },
     {
-     "title": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
-     "link": "https://stocktwits.com/news-articles/markets/equity/democratic-senators-introduce-bill-to-tax-ai-data-centers-on-power-usage/cN5yLWGRaby?.tsrc=rss",
-     "published": "2026-12-15T21:59+00:00"
+     "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+     "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
+     "published": "2026-12-16T06:03+00:00"
     },
     {
-     "title": "Nvidia stock hits lowest level since May 2025",
-     "link": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html?.tsrc=rss",
-     "published": "2026-12-15T21:58+00:00"
+     "title": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
+     "link": "https://finance.yahoo.com/technology/ai/articles/merifund-capital-management-monitors-nsa-054000818.html?.tsrc=rss",
+     "published": "2026-12-16T05:40+00:00"
     },
     {
-     "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-     "link": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html?.tsrc=rss",
-     "published": "2026-12-15T21:47+00:00"
+     "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+     "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+     "published": "2026-12-16T01:46+00:00"
     },
     {
-     "title": "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-calls-spacex-most-213005005.html?.tsrc=rss",
-     "published": "2026-12-15T21:30+00:00"
+     "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+     "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
+     "published": "2026-12-16T00:31+00:00"
     },
     {
-     "title": "OpenAI's Skydive wows users: Watch the YF demo",
-     "link": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html?.tsrc=rss",
-     "published": "2026-12-15T21:23+00:00"
+     "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+     "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html?.tsrc=rss",
+     "published": "2026-12-16T00:16+00:00"
     },
     {
-     "title": "Anthropic Stock Climbs As First IPO Lockup Period Expires",
-     "link": "https://finance.yahoo.com/m/2358c941-92f0-3556-ab9c-d516d62b3b37/anthropic-stock-climbs-as.html?.tsrc=rss",
-     "published": "2026-12-15T21:11+00:00"
+     "title": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
+     "link": "https://finance.yahoo.com/real-estate/articles/kitchen-remodeler-austin-together-design-235500958.html?.tsrc=rss",
+     "published": "2026-12-15T23:55+00:00"
     },
     {
-     "title": "AI Phase 2: Why the Smart Money Is Moving From Chipmakers to These 5 AI Adopters in 2027",
-     "link": "https://finance.yahoo.com/technology/ai/articles/ai-phase-2-why-smart-211059434.html?.tsrc=rss",
-     "published": "2026-12-15T21:10+00:00"
+     "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+     "link": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
+     "published": "2026-12-15T23:00+00:00"
     },
     {
-     "title": "Marvell’s (MRVL) Growth Has More Room to Run",
-     "link": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html?.tsrc=rss",
-     "published": "2026-12-15T21:10+00:00"
+     "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+     "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
+     "published": "2026-12-15T22:50+00:00"
     },
     {
-     "title": "Sector Update: Tech Stocks Gain Late Afternoon",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-afternoon-203541309.html?.tsrc=rss",
-     "published": "2026-12-15T20:35+00:00"
+     "title": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+     "link": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
+     "published": "2026-12-15T22:39+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-15T22:45Z",
+   "fetched": "2026-12-16T08:23Z",
    "news": [
+    {
+     "title": "Redwire (RDW) Stock Fair Value Edges Lower As Analysts Split On Execution And Growth",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/redwire-rdw-stock-fair-value-011026458.html?.tsrc=rss",
+     "published": "2026-12-16T01:10+00:00"
+    },
     {
      "title": "Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here",
      "link": "https://www.tikr.com/blog/redwire-lost-18-in-a-month-roth-sees-137-upside-from-here?ref=yahoofinance&tlnk=yf-261214-9m5vr5pw&.tsrc=rss",
@@ -168,18 +173,23 @@
      "title": "2 Space Stocks That Could Make You Richer in 2027",
      "link": "https://www.fool.com/investing/2026/12/05/2-space-stocks-that-could-make-you-richer-in-2027/?.tsrc=rss",
      "published": "2026-12-05T16:25+00:00"
-    },
-    {
-     "title": "Why Is Redwire Corporation (RDW) Up 18.6% Since Last Earnings Report?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-redwire-corporation-rdw-18-153026166.html?.tsrc=rss",
-     "published": "2026-12-04T15:30+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-15T22:45Z",
+   "fetched": "2026-12-16T08:23Z",
    "news": [
+    {
+     "title": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027",
+     "link": "https://www.fool.com/investing/2026/12/16/1-reason-ionq-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
+     "published": "2026-12-16T07:20+00:00"
+    },
+    {
+     "title": "Rigetti Computing (RGTI) Jumps 7% on Bargain-Hunting",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-jumps-7-052653247.html?.tsrc=rss",
+     "published": "2026-12-16T05:26+00:00"
+    },
     {
      "title": "Rigetti Computing Is Down 53% This Year Despite Today’s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
      "link": "https://247wallst.com/investing/2026/12/15/rigetti-computing-is-down-53-this-year-despite-todays-5-gain-what-will-it-take-to-get-rgti-stock-back-to-22/?.tsrc=rss",
@@ -219,16 +229,6 @@
      "title": "Potential Risks and Challenges for QBTS Heading Into 2027",
      "link": "https://finance.yahoo.com/markets/stocks/articles/potential-risks-challenges-qbts-heading-134500383.html?.tsrc=rss",
      "published": "2026-12-15T13:45+00:00"
-    },
-    {
-     "title": "Brokers Suggest Investing in IonQ (IONQ): Read This Before Placing a Bet",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-ionq-ionq-133005586.html?.tsrc=rss",
-     "published": "2026-12-15T13:30+00:00"
-    },
-    {
-     "title": "IonQ, Inc. (IONQ) Is a Trending Stock: Facts to Know Before Betting on It",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-inc-ionq-trending-stock-130008316.html?.tsrc=rss",
-     "published": "2026-12-15T13:00+00:00"
     }
    ]
   }

@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T22:45:12Z",
+  "updated_at": "2026-12-16T08:23:15Z",
   "ok": 8,
   "failed": 0,
   "prices": {
     "USDKRW": {
-      "price": 1324.770718,
-      "asof": "2026-12-15",
+      "price": 1340.713379,
+      "asof": "2026-12-16",
       "source": "er-api",
       "stale": false,
       "prev": null,
@@ -13,65 +13,65 @@
       "kind": "fx"
     },
     "RAM": {
-      "price": 4.329999923706055,
-      "asof": "2026-12-15",
+      "price": 4.539999961853027,
+      "asof": "2026-12-14",
       "source": "yahoo",
       "stale": false,
-      "prev": 4.539999961853027,
+      "prev": 4.769999980926514,
       "name": "Roundhill T-REX DRAM Daily 2X",
       "kind": "us"
     },
     "TSLA": {
-      "price": 366.17999267578125,
-      "asof": "2026-12-15",
+      "price": 362.57000732421875,
+      "asof": "2026-12-14",
       "source": "yahoo",
       "stale": false,
-      "prev": 362.57000732421875,
+      "prev": 349.1700134277344,
       "name": "테슬라",
       "kind": "us"
     },
     "GOOG": {
-      "price": 258.9200134277344,
-      "asof": "2026-12-15",
+      "price": 263.0400085449219,
+      "asof": "2026-12-14",
       "source": "yahoo",
       "stale": false,
-      "prev": 263.0400085449219,
+      "prev": 264.79998779296875,
       "name": "알파벳 C",
       "kind": "us"
     },
     "RDW": {
-      "price": 5.829999923706055,
-      "asof": "2026-12-15",
+      "price": 6.179999828338623,
+      "asof": "2026-12-14",
       "source": "yahoo",
       "stale": false,
-      "prev": 6.179999828338623,
+      "prev": 6.690000057220459,
       "name": "레드와이어",
       "kind": "us"
     },
     "IONQ": {
-      "price": 29.760000228881836,
-      "asof": "2026-12-15",
+      "price": 28.399999618530273,
+      "asof": "2026-12-14",
       "source": "yahoo",
       "stale": false,
-      "prev": 28.399999618530273,
+      "prev": 29.0,
       "name": "아이온큐",
       "kind": "us"
     },
     "458730": {
-      "price": 14450.0,
-      "asof": "2026-12-15",
+      "price": 14210.0,
+      "asof": "2026-12-16",
       "source": "yahoo",
       "stale": false,
-      "prev": 14375.0,
+      "prev": 14450.0,
       "name": "TIGER 미국배당다우존스",
       "kind": "kr"
     },
     "0190C0": {
-      "price": 6910.0,
-      "asof": "2026-12-15",
+      "price": 6740.0,
+      "asof": "2026-12-16",
       "source": "yahoo",
       "stale": false,
-      "prev": 6900.0,
+      "prev": 6910.0,
       "name": "RISE 현대차고정피지컬AI",
       "kind": "kr"
     }

@@ -1,129 +1,134 @@
 {
- "updated_at": "2026-12-17T08:22:44Z",
+ "updated_at": "2026-12-17T22:01:49Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-17T08:22Z",
+   "fetched": "2026-12-17T22:01Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-17T08:22Z",
+   "fetched": "2026-12-17T22:01Z",
    "news": [
     {
-     "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
-     "link": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/?.tsrc=rss",
-     "published": "2026-12-17T05:50+00:00"
+     "title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
+     "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
+     "published": "2026-12-17T21:03+00:00"
     },
     {
-     "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-     "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
-     "published": "2026-12-17T04:07+00:00"
+     "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+     "link": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?.tsrc=rss",
+     "published": "2026-12-17T20:36+00:00"
     },
     {
-     "title": "Coinbase takes on Wall Street with stock perpetuals",
-     "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
-     "published": "2026-12-17T04:00+00:00"
+     "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening",
+     "link": "https://www.tikr.com/blog/musk-tesla-has-superhuman-vision-a-robotaxi-crash-in-round-rock-gives-tesla-bears-an-opening?ref=yahoofinance&tlnk=yf-261217-653fr3g4&.tsrc=rss",
+     "published": "2026-12-17T20:16+00:00"
     },
     {
-     "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
-     "link": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/?.tsrc=rss",
-     "published": "2026-12-17T03:24+00:00"
+     "title": "SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-colossus-3-expectations-195713757.html?.tsrc=rss",
+     "published": "2026-12-17T19:57+00:00"
     },
     {
-     "title": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
-     "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/?.tsrc=rss",
-     "published": "2026-12-17T01:51+00:00"
+     "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
+     "link": "https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss",
+     "published": "2026-12-17T18:33+00:00"
     },
     {
-     "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
-     "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss",
-     "published": "2026-12-17T01:49+00:00"
+     "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+     "link": "https://247wallst.com/investing/2026/12/17/meta-will-give-employees-monthly-ai-token-budgets-starting-in-january/?.tsrc=rss",
+     "published": "2026-12-17T18:32+00:00"
     },
     {
-     "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-     "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2?.tsrc=rss",
-     "published": "2026-12-17T00:03+00:00"
+     "title": "Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
+     "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/?.tsrc=rss",
+     "published": "2026-12-17T17:48+00:00"
     },
     {
-     "title": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/did-robotaxi-competition-just-shift-232109393.html?.tsrc=rss",
-     "published": "2026-12-16T23:21+00:00"
+     "title": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+     "link": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/?.tsrc=rss",
+     "published": "2026-12-17T17:17+00:00"
     },
     {
-     "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-     "link": "https://finance.yahoo.com/m/53b56377-904b-365f-9e4b-701d0e7f8fe1/spacex-is-developing-ai-chips.html?.tsrc=rss",
-     "published": "2026-12-16T22:50+00:00"
+     "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here’s How Much His Gain Has Grown",
+     "link": "https://247wallst.com/investing/2026/12/17/a-65-year-old-who-bought-1000-tesla-shares-at-311-just-watched-a-tech-rally-push-it-up-4-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+     "published": "2026-12-17T17:04+00:00"
     },
     {
-     "title": "Musk denies report of SpaceX partnering with Broadcom for custom AI chip",
-     "link": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html?.tsrc=rss",
-     "published": "2026-12-16T22:33+00:00"
+     "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
+     "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html?.tsrc=rss",
+     "published": "2026-12-17T16:45+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-17T08:22Z",
+   "fetched": "2026-12-17T22:01Z",
    "news": [
     {
-     "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
-     "link": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/?.tsrc=rss",
-     "published": "2026-12-17T05:50+00:00"
+     "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
+     "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-rips.html?.tsrc=rss",
+     "published": "2026-12-17T21:48+00:00"
     },
     {
-     "title": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
-     "link": "https://finance.yahoo.com/technology/ai/articles/could-intel-intc-gain-ai-051250179.html?.tsrc=rss",
-     "published": "2026-12-17T05:12+00:00"
+     "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+     "link": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/nvidia%2C-anthropic%2C-micron%2C.html?.tsrc=rss",
+     "published": "2026-12-17T21:22+00:00"
     },
     {
-     "title": "AP Top Financial News at 3:13 a.m. EST",
-     "link": "https://finance.yahoo.com/technology/ai/articles/ap-top-financial-news-12-050000863.html?.tsrc=rss",
-     "published": "2026-12-17T05:00+00:00"
+     "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html?.tsrc=rss",
+     "published": "2026-12-17T21:05+00:00"
     },
     {
-     "title": "AP Top Extended Financial Headlines at 3:13 a.m. EST",
-     "link": "https://finance.yahoo.com/technology/ai/articles/ap-top-extended-financial-headlines-050000520.html?.tsrc=rss",
-     "published": "2026-12-17T05:00+00:00"
+     "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/17/ionq-vs-soundhound-ai-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/?.tsrc=rss",
+     "published": "2026-12-17T20:38+00:00"
     },
     {
-     "title": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
-     "link": "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker%E2%80%99s-lack-of.html?.tsrc=rss",
-     "published": "2026-12-17T03:58+00:00"
+     "title": "What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan",
+     "link": "https://finance.yahoo.com/real-estate/articles/55-inch-smart-tv-costs-202300166.html?.tsrc=rss",
+     "published": "2026-12-17T20:23+00:00"
     },
     {
-     "title": "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says ‘Big Tech Doesn’t Dictate How Our Kids Learn’",
-     "link": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
-     "published": "2026-12-17T02:50+00:00"
+     "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
+     "link": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
+     "published": "2026-12-17T20:09+00:00"
     },
     {
-     "title": "Google agrees to allow schools to turn off AI features in $1B settlement",
-     "link": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement?.tsrc=rss",
-     "published": "2026-12-17T02:49+00:00"
+     "title": "S&P 500 Nears A Slide Not Seen Since 1941",
+     "link": "https://www.trefis.com/stock/spy/articles/635644/sell-stocks-before-january-a-slide-not-seen-since-1941/2026-12-17?.tsrc=rss",
+     "published": "2026-12-17T19:29+00:00"
     },
     {
-     "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
-     "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
-     "published": "2026-12-17T02:22+00:00"
+     "title": "SPY Looks Cheaper, But Profits Did The Work",
+     "link": "https://www.trefis.com/stock/spy/articles/635402/spy-looks-cheaper-but-profits-did-the-work/2026-12-17?.tsrc=rss",
+     "published": "2026-12-17T19:27+00:00"
     },
     {
-     "title": "How Investors May Respond To Google (GOOGL) FTC Privacy Settlement",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-google-googl-021108586.html?.tsrc=rss",
-     "published": "2026-12-17T02:11+00:00"
+     "title": "Clutch Report: B2B Buyers Now Start Their Provider Search in AI Almost as Often as Google",
+     "link": "https://finance.yahoo.com/technology/ai/articles/clutch-report-b2b-buyers-now-191800327.html?.tsrc=rss",
+     "published": "2026-12-17T19:18+00:00"
     },
     {
-     "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
-     "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html?.tsrc=rss",
-     "published": "2026-12-17T01:35+00:00"
+     "title": "Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network",
+     "link": "https://www.tikr.com/blog/bill-ackman-backs-the-bull-case-on-uber-commoditized-robotaxis-help-its-network?ref=yahoofinance&tlnk=yf-261217-rv83gj98&.tsrc=rss",
+     "published": "2026-12-17T19:08+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-17T08:22Z",
+   "fetched": "2026-12-17T22:01Z",
    "news": [
+    {
+     "title": "Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?",
+     "link": "https://www.fool.com/coverage/charts/2026/12/17/redwire-vs-rocket-lab-which-space-stock-has-better-the-better-revenue-trend/?.tsrc=rss",
+     "published": "2026-12-17T19:39+00:00"
+    },
     {
      "title": "Can RDW's EnduroSat Partnership Expand Its European Space Business?",
      "link": "https://finance.yahoo.com/technology/articles/rdws-endurosat-partnership-expand-european-130600498.html?.tsrc=rss",
@@ -168,18 +173,43 @@
      "title": "Supply Deal Win Raises The Case For Redwire Stock In Defense Drones",
      "link": "https://finance.yahoo.com/markets/stocks/articles/supply-deal-win-raises-case-231027982.html?.tsrc=rss",
      "published": "2026-12-05T23:10+00:00"
-    },
-    {
-     "title": "Redwire Trades Near $7 After a 76% Drop. Could It Be a 10-Bagger by 2030?",
-     "link": "https://www.fool.com/investing/2026/12/05/redwire-trades-near-usd7-after-a-76-drop-could-it-be-a-10-bagger-by-2030/?.tsrc=rss",
-     "published": "2026-12-05T16:35+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-17T08:22Z",
+   "fetched": "2026-12-17T22:01Z",
    "news": [
+    {
+     "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/17/ionq-vs-soundhound-ai-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/?.tsrc=rss",
+     "published": "2026-12-17T20:38+00:00"
+    },
+    {
+     "title": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
+     "link": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-india-quantum-200942640.html?.tsrc=rss",
+     "published": "2026-12-17T20:09+00:00"
+    },
+    {
+     "title": "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?",
+     "link": "https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/?.tsrc=rss",
+     "published": "2026-12-17T19:51+00:00"
+    },
+    {
+     "title": "IonQ Stock Outlook: Should You Consider Buying Ahead of 2027?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-outlook-consider-buying-190000181.html?.tsrc=rss",
+     "published": "2026-12-17T19:00+00:00"
+    },
+    {
+     "title": "BigBear.ai vs. IonQ: Here's the Stock I'd Buy Today",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/17/bigbear-ai-vs-ionq-here-s-the-stock-i-d-buy-today/?.tsrc=rss",
+     "published": "2026-12-17T18:19+00:00"
+    },
+    {
+     "title": "IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy?",
+     "link": "https://www.tikr.com/blog/ionq-is-down-35-in-a-year-q-day-is-coming-much-faster-than-predicted-says-its-ceo-time-to-buy?ref=yahoofinance&tlnk=yf-261217-qxv4p5vc&.tsrc=rss",
+     "published": "2026-12-17T11:27+00:00"
+    },
     {
      "title": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
      "link": "https://www.tikr.com/blog/trump-plans-export-curbs-on-quantum-tech-ionqs-ceo-already-calls-its-rd-a-national-asset?ref=yahoofinance&tlnk=yf-261216-42cm5qfv&.tsrc=rss",
@@ -199,36 +229,6 @@
      "title": "Quantum Foundry Joins Internet2 as an Industry Member, Demonstrates Live Quantum Key Distribution at SC26",
      "link": "https://finance.yahoo.com/technology/ai/articles/quantum-foundry-joins-internet2-industry-181500762.html?.tsrc=rss",
      "published": "2026-12-16T18:15+00:00"
-    },
-    {
-     "title": "If You Could Only Buy 1 Quantum Computing Stock in 2027, Make It This One",
-     "link": "https://www.fool.com/investing/2026/12/16/if-you-could-only-buy-1-quantum-computing-stock-in-2027-make-it-this-one/?.tsrc=rss",
-     "published": "2026-12-16T16:20+00:00"
-    },
-    {
-     "title": "Why Is Infleqtion, Inc. (INFQ) Up 20.7% Since Last Earnings Report?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-infleqtion-inc-infq-20-153002257.html?.tsrc=rss",
-     "published": "2026-12-16T15:30+00:00"
-    },
-    {
-     "title": "SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally",
-     "link": "https://www.tikr.com/blog/sealsq-sinks-23-on-150-million-registered-direct-offering-after-18-rally?ref=yahoofinance&tlnk=yf-261216-rw7p7pcc&.tsrc=rss",
-     "published": "2026-12-16T14:44+00:00"
-    },
-    {
-     "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
-     "link": "https://finance.yahoo.com/technology/ai/articles/ionq-deepens-partnership-honeywell-quantum-122100583.html?.tsrc=rss",
-     "published": "2026-12-16T12:21+00:00"
-    },
-    {
-     "title": "IonQ Signs Agreement with Indian Institute of Science to Establish Quantum Computing Centre in India",
-     "link": "https://investorshub.advfn.com/market-news/article/41947/ionq-signs-agreement-with-indian-institute-of-science-to-establish-quantum-computing-centre-in-india?.tsrc=rss",
-     "published": "2026-12-16T11:01+00:00"
-    },
-    {
-     "title": "Prediction: A $1,000 Investment in IonQ Will Be Worth This Much by the End of 2027",
-     "link": "https://www.fool.com/investing/2026/12/16/prediction-usd1000-investment-ionq-worth-this-much-end-2027/?.tsrc=rss",
-     "published": "2026-12-16T10:03+00:00"
     }
    ]
   }

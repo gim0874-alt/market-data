@@ -1,17 +1,42 @@
 {
- "updated_at": "2026-12-17T22:01:49Z",
+ "updated_at": "2026-12-18T08:22:55Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-17T22:01Z",
+   "fetched": "2026-12-18T08:22Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-17T22:01Z",
+   "fetched": "2026-12-18T08:22Z",
    "news": [
+    {
+     "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+     "link": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/?.tsrc=rss",
+     "published": "2026-12-18T08:05+00:00"
+    },
+    {
+     "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+     "link": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/?.tsrc=rss",
+     "published": "2026-12-18T02:20+00:00"
+    },
+    {
+     "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+     "link": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/?.tsrc=rss",
+     "published": "2026-12-17T23:20+00:00"
+    },
+    {
+     "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+     "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional?.tsrc=rss",
+     "published": "2026-12-17T22:33+00:00"
+    },
+    {
+     "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
+     "link": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html?.tsrc=rss",
+     "published": "2026-12-17T22:30+00:00"
+    },
     {
      "title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
      "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
@@ -36,93 +61,68 @@
      "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
      "link": "https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss",
      "published": "2026-12-17T18:33+00:00"
-    },
-    {
-     "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
-     "link": "https://247wallst.com/investing/2026/12/17/meta-will-give-employees-monthly-ai-token-budgets-starting-in-january/?.tsrc=rss",
-     "published": "2026-12-17T18:32+00:00"
-    },
-    {
-     "title": "Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
-     "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/?.tsrc=rss",
-     "published": "2026-12-17T17:48+00:00"
-    },
-    {
-     "title": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
-     "link": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/?.tsrc=rss",
-     "published": "2026-12-17T17:17+00:00"
-    },
-    {
-     "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here’s How Much His Gain Has Grown",
-     "link": "https://247wallst.com/investing/2026/12/17/a-65-year-old-who-bought-1000-tesla-shares-at-311-just-watched-a-tech-rally-push-it-up-4-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-     "published": "2026-12-17T17:04+00:00"
-    },
-    {
-     "title": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
-     "link": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html?.tsrc=rss",
-     "published": "2026-12-17T16:45+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-17T22:01Z",
+   "fetched": "2026-12-18T08:22Z",
    "news": [
     {
-     "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
-     "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-rips.html?.tsrc=rss",
-     "published": "2026-12-17T21:48+00:00"
+     "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+     "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/?.tsrc=rss",
+     "published": "2026-12-18T08:05+00:00"
     },
     {
-     "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
-     "link": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/nvidia%2C-anthropic%2C-micron%2C.html?.tsrc=rss",
-     "published": "2026-12-17T21:22+00:00"
+     "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+     "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-050757517.html?.tsrc=rss",
+     "published": "2026-12-18T05:07+00:00"
     },
     {
-     "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html?.tsrc=rss",
-     "published": "2026-12-17T21:05+00:00"
+     "title": "Reddit’s Google risk explained as data deal enters final 120-day stage",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-google-risk-explained-data-023239794.html?.tsrc=rss",
+     "published": "2026-12-18T02:32+00:00"
     },
     {
-     "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
-     "link": "https://www.fool.com/coverage/better-buy/2026/12/17/ionq-vs-soundhound-ai-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/?.tsrc=rss",
-     "published": "2026-12-17T20:38+00:00"
+     "title": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-shares-slip-google-deal-022901059.html?.tsrc=rss",
+     "published": "2026-12-18T02:29+00:00"
     },
     {
-     "title": "What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan",
-     "link": "https://finance.yahoo.com/real-estate/articles/55-inch-smart-tv-costs-202300166.html?.tsrc=rss",
-     "published": "2026-12-17T20:23+00:00"
+     "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+     "link": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/?.tsrc=rss",
+     "published": "2026-12-18T02:20+00:00"
     },
     {
-     "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
-     "link": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
-     "published": "2026-12-17T20:09+00:00"
+     "title": "Top 5 Debt Free Stocks to Buy for 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html?.tsrc=rss",
+     "published": "2026-12-18T01:35+00:00"
     },
     {
-     "title": "S&P 500 Nears A Slide Not Seen Since 1941",
-     "link": "https://www.trefis.com/stock/spy/articles/635644/sell-stocks-before-january-a-slide-not-seen-since-1941/2026-12-17?.tsrc=rss",
-     "published": "2026-12-17T19:29+00:00"
+     "title": "Could Applied Digital Actually Climb 55%? Or Is Wells Fargo Totally Wrong?",
+     "link": "https://www.tikr.com/blog/could-applied-digital-actually-climb-55-or-is-wells-fargo-totally-wrong?ref=yahoofinance&tlnk=yf-261217-7cfh2wqv&.tsrc=rss",
+     "published": "2026-12-18T00:50+00:00"
     },
     {
-     "title": "SPY Looks Cheaper, But Profits Did The Work",
-     "link": "https://www.trefis.com/stock/spy/articles/635402/spy-looks-cheaper-but-profits-did-the-work/2026-12-17?.tsrc=rss",
-     "published": "2026-12-17T19:27+00:00"
+     "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+     "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+     "published": "2026-12-18T00:29+00:00"
     },
     {
-     "title": "Clutch Report: B2B Buyers Now Start Their Provider Search in AI Almost as Often as Google",
-     "link": "https://finance.yahoo.com/technology/ai/articles/clutch-report-b2b-buyers-now-191800327.html?.tsrc=rss",
-     "published": "2026-12-17T19:18+00:00"
+     "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+     "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+     "published": "2026-12-18T00:26+00:00"
     },
     {
-     "title": "Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network",
-     "link": "https://www.tikr.com/blog/bill-ackman-backs-the-bull-case-on-uber-commoditized-robotaxis-help-its-network?ref=yahoofinance&tlnk=yf-261217-rv83gj98&.tsrc=rss",
-     "published": "2026-12-17T19:08+00:00"
+     "title": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
+     "link": "https://www.tikr.com/blog/amazons-mix-of-enterprise-frontier-models-and-custom-chips-is-underappreciated-by-the-market-per-eric-sheridan-time-to-buy?ref=yahoofinance&tlnk=yf-261217-cpj446gr&.tsrc=rss",
+     "published": "2026-12-17T23:13+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-17T22:01Z",
+   "fetched": "2026-12-18T08:22Z",
    "news": [
     {
      "title": "Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?",
@@ -178,7 +178,7 @@
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-17T22:01Z",
+   "fetched": "2026-12-18T08:22Z",
    "news": [
     {
      "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",

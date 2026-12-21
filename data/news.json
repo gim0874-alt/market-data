@@ -1,129 +1,139 @@
 {
- "updated_at": "2026-12-18T21:59:45Z",
+ "updated_at": "2026-12-21T08:37:49Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-18T21:59Z",
+   "fetched": "2026-12-21T08:37Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-18T21:59Z",
+   "fetched": "2026-12-21T08:37Z",
    "news": [
     {
-     "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-     "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
-     "published": "2026-12-18T21:41+00:00"
+     "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing",
+     "link": "https://finance.yahoo.com/technology/ai/articles/trying-restrict-research-confuses-us-053455166.html?.tsrc=rss",
+     "published": "2026-12-21T05:34+00:00"
     },
     {
-     "title": "Australia Electric Vehicle Charging Infrastructure Market Forecast to Grow from AUD 640 Million (2025) to AUD 2.37 Billion by 2035, Profiling Tesla, Ampol, Chargefox & 6 Other Key Players",
-     "link": "https://finance.yahoo.com/energy/articles/australia-electric-vehicle-charging-infrastructure-213600627.html?.tsrc=rss",
-     "published": "2026-12-18T21:36+00:00"
+     "title": "Elon Musk sends strong warning to U.S. on China’s solar surge",
+     "link": "https://www.thestreet.com/economy/elon-musk-strong-warning-to-us-on-china-solar-surge-national-debt?.tsrc=rss",
+     "published": "2026-12-21T04:07+00:00"
     },
     {
-     "title": "Middle East and Africa Electric Vehicle Market Forecast to Grow from $4 Billion (2025) to $18 Billion by 2035, Profiling Tesla, BYD, Nissan & 6 Other Key Players",
-     "link": "https://finance.yahoo.com/energy/articles/middle-east-africa-electric-vehicle-213500254.html?.tsrc=rss",
-     "published": "2026-12-18T21:35+00:00"
+     "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
+     "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8?.tsrc=rss",
+     "published": "2026-12-21T02:23+00:00"
     },
     {
-     "title": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”",
-     "link": "https://www.tikr.com/blog/tesla-rises-3-as-seaport-lifts-target-to-483-sees-legitimate-multitrillion-dollar-opportunity?ref=yahoofinance&tlnk=yf-261218-6p85c6x2&.tsrc=rss",
-     "published": "2026-12-18T20:08+00:00"
+     "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+     "link": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
+     "published": "2026-12-21T02:20+00:00"
     },
     {
-     "title": "Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?",
-     "link": "https://www.tikr.com/blog/musk-calls-china-the-biggest-and-toughest-market-in-the-world-is-teslas-model-y-really-no-1?ref=yahoofinance&tlnk=yf-261218-xfh2jj7c&.tsrc=rss",
-     "published": "2026-12-18T19:56+00:00"
+     "title": "Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report",
+     "link": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-sounds-quantum-encryption-013004512.html?.tsrc=rss",
+     "published": "2026-12-21T01:30+00:00"
     },
     {
-     "title": "Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking",
-     "link": "https://www.tikr.com/blog/rivians-self-driving-could-be-only-six-months-behind-tesla-next-year-teslas-fsd-lead-is-shrinking?ref=yahoofinance&tlnk=yf-261218-rm2jgmwm&.tsrc=rss",
-     "published": "2026-12-18T19:40+00:00"
+     "title": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
+     "link": "https://www.fool.com/investing/2026/12/20/tesla-s-year-end-delivery-report-is-expected-in-about-2-weeks-history-says-what-happened-to-the-stock-after-the-last-5/?.tsrc=rss",
+     "published": "2026-12-21T01:12+00:00"
     },
     {
-     "title": "Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/does-tesla-tsla-face-bigger-191341995.html?.tsrc=rss",
-     "published": "2026-12-18T19:13+00:00"
+     "title": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
+     "link": "https://www.tikr.com/blog/musk-tesla-self-driving-is-incredible-joe-rogan-just-gave-fsd-the-ad-campaign-tesla-never-paid-for?ref=yahoofinance&tlnk=yf-261220-whx5rqcg&.tsrc=rss",
+     "published": "2026-12-20T22:52+00:00"
     },
     {
-     "title": "Bill Ackman Bets on Uber as Robotaxis From Tesla, Waymo Threaten to Disrupt Ride-Hailing",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-bets-uber-robotaxis-190006996.html?.tsrc=rss",
-     "published": "2026-12-18T19:00+00:00"
+     "title": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
+     "link": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
+     "published": "2026-12-20T19:20+00:00"
     },
     {
-     "title": "‘No Demand… No Awareness’: Gary Black Has a Blunt Warning for Tesla Bulls Betting on Robotaxi",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/no-demand-no-awareness-gary-183009993.html?.tsrc=rss",
-     "published": "2026-12-18T18:30+00:00"
+     "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+     "link": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/?.tsrc=rss",
+     "published": "2026-12-20T17:28+00:00"
     },
     {
-     "title": "SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030.",
-     "link": "https://www.fool.com/investing/2026/12/18/spacex-and-tesla-just-called-off-their-merger-here-s-what-usd10-000-in-spacex-stock-could-be-worth-by-2030/?.tsrc=rss",
-     "published": "2026-12-18T18:21+00:00"
+     "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
+     "link": "https://www.fool.com/investing/2026/12/20/forget-robotaxi-rivian-ai-ambitions-much-bigger-than-you-think/?.tsrc=rss",
+     "published": "2026-12-20T16:43+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-18T21:59Z",
+   "fetched": "2026-12-21T08:37Z",
    "news": [
     {
-     "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
-     "link": "https://finance.yahoo.com/technology/articles/b2b-enterprise-industrial-wearables-market-215000326.html?.tsrc=rss",
-     "published": "2026-12-18T21:50+00:00"
+     "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+     "link": "https://stocktwits.com/news-articles/markets/equity/paul-isaac-warns-of-ai-valuation-excesses-flags-nvidia-risks-while-eyeing-opportunities-in-amazon-alphabet-energy-and-gold-stocks/cNdfzUtRa3I?.tsrc=rss",
+     "published": "2026-12-21T06:47+00:00"
     },
     {
-     "title": "Anthropic is helping pay a Bitcoin miner's interest bill",
-     "link": "https://www.thestreet.com/crypto/markets/anthropic-is-helping-pay-a-bitcoin-miners-interest-bill?.tsrc=rss",
-     "published": "2026-12-18T21:30+00:00"
+     "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+     "link": "https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu?.tsrc=rss",
+     "published": "2026-12-21T04:01+00:00"
     },
     {
-     "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
-     "link": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56&.tsrc=rss",
-     "published": "2026-12-18T21:12+00:00"
+     "title": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
+     "link": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
+     "published": "2026-12-20T21:04+00:00"
     },
     {
-     "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
-     "link": "https://finance.yahoo.com/technology/articles/streaming-data-processing-system-software-205700167.html?.tsrc=rss",
-     "published": "2026-12-18T20:57+00:00"
+     "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+     "link": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/?.tsrc=rss",
+     "published": "2026-12-20T17:28+00:00"
     },
     {
-     "title": "Sector Update: Tech Stocks Rise Late Afternoon",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-204846932.html?.tsrc=rss",
-     "published": "2026-12-18T20:48+00:00"
+     "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+     "link": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
+     "published": "2026-12-20T15:50+00:00"
     },
     {
-     "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
-     "link": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4&.tsrc=rss",
-     "published": "2026-12-18T20:43+00:00"
+     "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+     "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
+     "published": "2026-12-20T15:38+00:00"
     },
     {
-     "title": "Renting, Buying, EMI or Second-Hand: The 2026 Cost of a 43-Inch Smart TV for a Bangalore Tenant on an 11-Month Project Posting, as Rentomojo Lists It at ₹1,024 a Month on an 11-Month Plan",
-     "link": "https://finance.yahoo.com/real-estate/articles/renting-buying-emi-second-hand-202600183.html?.tsrc=rss",
-     "published": "2026-12-18T20:26+00:00"
+     "title": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+     "link": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/?.tsrc=rss",
+     "published": "2026-12-20T15:23+00:00"
     },
     {
-     "title": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
-     "link": "https://www.trefis.com/stock/goog/articles/636866/can-alphabet-stock-recover-while-spending-eats-its-cash/2026-12-18?.tsrc=rss",
-     "published": "2026-12-18T20:24+00:00"
+     "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+     "link": "https://www.tikr.com/blog/63-of-businesses-expect-anthropic-to-take-the-biggest-share-of-new-ai-spend-thats-great-news-for-amazon?ref=yahoofinance&tlnk=yf-261220-4pwpvcwm&.tsrc=rss",
+     "published": "2026-12-20T15:06+00:00"
     },
     {
-     "title": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”",
-     "link": "https://www.tikr.com/blog/tesla-rises-3-as-seaport-lifts-target-to-483-sees-legitimate-multitrillion-dollar-opportunity?ref=yahoofinance&tlnk=yf-261218-6p85c6x2&.tsrc=rss",
-     "published": "2026-12-18T20:08+00:00"
+     "title": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
+     "link": "https://www.tikr.com/blog/waymo-and-uber-might-even-join-forces-and-merge-predicts-jason-calacanis-alphabet-needs-a-fix-for-its-robotaxi-gap?ref=yahoofinance&tlnk=yf-261220-25mcxvcv&.tsrc=rss",
+     "published": "2026-12-20T14:21+00:00"
     },
     {
-     "title": "Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast",
-     "link": "https://www.tikr.com/blog/musk-praises-googles-very-impressive-model-production-line-alphabet-is-shipping-cheaper-models-fast?ref=yahoofinance&tlnk=yf-261218-45cc5fr7&.tsrc=rss",
-     "published": "2026-12-18T20:02+00:00"
+     "title": "Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027",
+     "link": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/?.tsrc=rss",
+     "published": "2026-12-20T14:20+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-18T21:59Z",
+   "fetched": "2026-12-21T08:37Z",
    "news": [
+    {
+     "title": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
+     "link": "https://www.tikr.com/blog/redwire-is-down-77-from-its-may-high-despite-a-record-620-million-backlog-time-to-buy?ref=yahoofinance&tlnk=yf-261220-v696hmxc&.tsrc=rss",
+     "published": "2026-12-20T20:36+00:00"
+    },
+    {
+     "title": "Prediction: This Will Be the Best-Performing Space Stock of 2027",
+     "link": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-best-performing-space-stock-of-2027/?.tsrc=rss",
+     "published": "2026-12-20T13:49+00:00"
+    },
     {
      "title": "Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?",
      "link": "https://www.fool.com/coverage/charts/2026/12/17/redwire-vs-rocket-lab-which-space-stock-has-better-the-better-revenue-trend/?.tsrc=rss",
@@ -158,28 +168,23 @@
      "title": "Can Redwire's Marine Corps Orders Strengthen Its Stalker UAS Business?",
      "link": "https://finance.yahoo.com/technology/articles/redwires-marine-corps-orders-strengthen-113300332.html?.tsrc=rss",
      "published": "2026-12-09T11:33+00:00"
-    },
-    {
-     "title": "Redwire (RDW) Dropped, What Is Behind The Latest Attention?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/redwire-rdw-dropped-behind-latest-010844928.html?.tsrc=rss",
-     "published": "2026-12-06T01:08+00:00"
-    },
-    {
-     "title": "Redwire (RDW) Stock Looks Rich Based On Its Sales Valuation",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/redwire-rdw-stock-looks-rich-001654628.html?.tsrc=rss",
-     "published": "2026-12-06T00:16+00:00"
-    },
-    {
-     "title": "Supply Deal Win Raises The Case For Redwire Stock In Defense Drones",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/supply-deal-win-raises-case-231027982.html?.tsrc=rss",
-     "published": "2026-12-05T23:10+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-18T21:59Z",
+   "fetched": "2026-12-21T08:37Z",
    "news": [
+    {
+     "title": "IQM Quantum (IQMX) Suddenly Surged 54%. Here’s What Happened",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/iqm-quantum-iqmx-suddenly-surged-235222364.html?.tsrc=rss",
+     "published": "2026-12-19T23:52+00:00"
+    },
+    {
+     "title": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti?",
+     "link": "https://www.tikr.com/blog/opinion-the-quantum-computing-emperor-has-no-clothes-so-where-does-that-leave-ionq-and-rigetti?ref=yahoofinance&tlnk=yf-261219-42p7wjgr&.tsrc=rss",
+     "published": "2026-12-19T07:19+00:00"
+    },
     {
      "title": "Why IonQ Quantum Stock Popped Today",
      "link": "https://www.fool.com/investing/2026/12/18/why-ionq-quantum-stock-popped-today/?.tsrc=rss",
@@ -219,16 +224,6 @@
      "title": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
      "link": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-india-quantum-200942640.html?.tsrc=rss",
      "published": "2026-12-17T20:09+00:00"
-    },
-    {
-     "title": "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?",
-     "link": "https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/?.tsrc=rss",
-     "published": "2026-12-17T19:51+00:00"
-    },
-    {
-     "title": "IonQ Stock Outlook: Should You Consider Buying Ahead of 2027?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-outlook-consider-buying-190000181.html?.tsrc=rss",
-     "published": "2026-12-17T19:00+00:00"
     }
    ]
   }

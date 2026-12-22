@@ -1,21 +1,46 @@
 {
- "updated_at": "2026-12-21T22:07:36Z",
+ "updated_at": "2026-12-22T08:27:27Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-21T22:07Z",
+   "fetched": "2026-12-22T08:27Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-21T22:07Z",
+   "fetched": "2026-12-22T08:27Z",
    "news": [
+    {
+     "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+     "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/?.tsrc=rss",
+     "published": "2026-12-22T01:20+00:00"
+    },
+    {
+     "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+     "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss",
+     "published": "2026-12-22T00:05+00:00"
+    },
+    {
+     "title": "See The Metropolitan, the redevelopment of Metrocenter",
+     "link": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/?.tsrc=rss",
+     "published": "2026-12-21T23:59+00:00"
+    },
+    {
+     "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/?.tsrc=rss",
+     "published": "2026-12-21T23:05+00:00"
+    },
     {
      "title": "SpaceX launches Starship 16 following fuel leak delay",
      "link": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html?.tsrc=rss",
      "published": "2026-12-21T21:32+00:00"
+    },
+    {
+     "title": "A $40 Million Reason to Buy Tesla Stock Today",
+     "link": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today?.tsrc=rss",
+     "published": "2026-12-21T21:07+00:00"
     },
     {
      "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
@@ -36,38 +61,33 @@
      "title": "Musk Said Kids Would Get SpaceX Shares “a Few Days Before Christmas.” He Delivered. Holders Shouldn’t Expect It to Stop",
      "link": "https://www.tikr.com/blog/musk-said-kids-would-get-spacex-shares-a-few-days-before-christmas-he-delivered-holders-shouldnt-expect-it-to-stop?ref=yahoofinance&tlnk=yf-261221-cc3vpv33&.tsrc=rss",
      "published": "2026-12-21T20:11+00:00"
-    },
-    {
-     "title": "Tesla (TSLA) Is Under Texas Safety Review After Cybercab Crash",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-under-texas-safety-200548402.html?.tsrc=rss",
-     "published": "2026-12-21T20:05+00:00"
-    },
-    {
-     "title": "Why Is SpaceX Worth 34 Times Paccar?",
-     "link": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21?.tsrc=rss",
-     "published": "2026-12-21T19:50+00:00"
-    },
-    {
-     "title": "Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’",
-     "link": "https://stocktwits.com/news-articles/markets/equity/tesla-investor-ross-gerber-upgrades-fsd-verdict-pretty-good-becomes-very-good/cNdQK2pRaEi?.tsrc=rss",
-     "published": "2026-12-21T18:45+00:00"
-    },
-    {
-     "title": "Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html?.tsrc=rss",
-     "published": "2026-12-21T18:32+00:00"
-    },
-    {
-     "title": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
-     "link": "https://247wallst.com/investing/2026/12/21/rivian-is-up-8-today-extending-a-month-long-rebound-but-still-down-31-this-year-what-will-it-take-to-get-rivn-stock-back-to-17/?.tsrc=rss",
-     "published": "2026-12-21T17:54+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-21T22:07Z",
+   "fetched": "2026-12-22T08:27Z",
    "news": [
+    {
+     "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+     "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH?.tsrc=rss",
+     "published": "2026-12-22T03:39+00:00"
+    },
+    {
+     "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+     "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+     "published": "2026-12-22T01:43+00:00"
+    },
+    {
+     "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html?.tsrc=rss",
+     "published": "2026-12-22T00:13+00:00"
+    },
+    {
+     "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
+     "published": "2026-12-21T22:20+00:00"
+    },
     {
      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
      "link": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html?.tsrc=rss",
@@ -79,51 +99,36 @@
      "published": "2026-12-21T21:35+00:00"
     },
     {
+     "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+     "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-213004556.html?.tsrc=rss",
+     "published": "2026-12-21T21:30+00:00"
+    },
+    {
      "title": "Why I’m Bearish on Anthropic (ANT) Despite Claude’s Growth",
      "link": "https://finance.yahoo.com/technology/ai/articles/why-m-bearish-anthropic-ant-212100671.html?.tsrc=rss",
      "published": "2026-12-21T21:21+00:00"
     },
     {
+     "title": "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today",
+     "link": "https://www.kiplinger.com/investing/stocks/stocks-rise-on-solid-fundamentals-and-seasonal-hope-stock-market-today?.tsrc=rss",
+     "published": "2026-12-21T21:14+00:00"
+    },
+    {
      "title": "Stocks close higher to start the holiday week",
      "link": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html?.tsrc=rss",
      "published": "2026-12-21T21:09+00:00"
-    },
-    {
-     "title": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
-     "link": "https://www.trefis.com/stock/orcl/articles/636904/oracle-s-322-billion-promise-7-years-of-cash-off-the-books/2026-12-21?.tsrc=rss",
-     "published": "2026-12-21T20:40+00:00"
-    },
-    {
-     "title": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
-     "link": "https://www.fool.com/investing/2026/12/21/sundar-pichai-alphabet-hit-with-usd1-billion-ftc-penalty-shareholders-worried/?.tsrc=rss",
-     "published": "2026-12-21T20:35+00:00"
-    },
-    {
-     "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
-     "link": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21?.tsrc=rss",
-     "published": "2026-12-21T20:30+00:00"
-    },
-    {
-     "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-     "link": "https://nypost.com/2026/12/21/business/anthropic-shares-plunge-11-after-stock-joins-nasdaq-100-index/?.tsrc=rss",
-     "published": "2026-12-21T20:00+00:00"
-    },
-    {
-     "title": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html?.tsrc=rss",
-     "published": "2026-12-21T19:57+00:00"
-    },
-    {
-     "title": "S&P 500 Rallies Ahead of Christmas, But Could Still Face Historic Year-End Losing Streak",
-     "link": "https://firstformoney.com/sp-500-rallies-ahead-of-christmas-but-could-still-face-historic-year-end-losing-streak/?.tsrc=rss",
-     "published": "2026-12-21T19:09+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-21T22:07Z",
+   "fetched": "2026-12-22T08:27Z",
    "news": [
+    {
+     "title": "How Investors May Respond To Redwire (RDW) 3D Bioprinted Vascular Tissue",
+     "link": "https://finance.yahoo.com/healthcare/articles/investors-may-respond-redwire-rdw-231350783.html?.tsrc=rss",
+     "published": "2026-12-21T23:13+00:00"
+    },
     {
      "title": "SpaceMD Achieves Vascular Tissue Bioprint in Space to Advance New Treatments for Premature Aging",
      "link": "https://finance.yahoo.com/healthcare/articles/spacemd-achieves-vascular-tissue-bioprint-120000127.html?.tsrc=rss",
@@ -168,22 +173,22 @@
      "title": "2 Small-Cap Space Stocks That Could Be the Next Rocket Lab",
      "link": "https://www.fool.com/investing/2026/12/10/2-small-cap-space-stocks-that-could-be-the-next-rocket-lab/?.tsrc=rss",
      "published": "2026-12-10T16:35+00:00"
-    },
-    {
-     "title": "Can Redwire's Marine Corps Orders Strengthen Its Stalker UAS Business?",
-     "link": "https://finance.yahoo.com/technology/articles/redwires-marine-corps-orders-strengthen-113300332.html?.tsrc=rss",
-     "published": "2026-12-09T11:33+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-21T22:07Z",
+   "fetched": "2026-12-22T08:27Z",
    "news": [
     {
      "title": "IonQ Has Soared 55% in a Month, Yet It’s Still Down 19% This Year. What Will It Take to Get IONQ Stock Back to $45?",
      "link": "https://247wallst.com/investing/2026/12/21/ionq-has-soared-55-in-a-month-yet-its-still-down-19-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/?.tsrc=rss",
      "published": "2026-12-21T20:02+00:00"
+    },
+    {
+     "title": "How to Play the 50%+ Rally in IonQ Stock This Month",
+     "link": "https://www.barchart.com/story/news/9384010/how-to-play-the-50-rally-in-ionq-stock-this-month?.tsrc=rss",
+     "published": "2026-12-21T19:29+00:00"
     },
     {
      "title": "IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69",
@@ -224,11 +229,6 @@
      "title": "Why IonQ Quantum Stock Popped Today",
      "link": "https://www.fool.com/investing/2026/12/18/why-ionq-quantum-stock-popped-today/?.tsrc=rss",
      "published": "2026-12-18T21:39+00:00"
-    },
-    {
-     "title": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech",
-     "link": "https://www.tikr.com/blog/ionq-soars-9-quantinuum-and-rigetti-up-14-as-quantum-stocks-rally-with-tech?ref=yahoofinance&tlnk=yf-261218-fw7x7f9q&.tsrc=rss",
-     "published": "2026-12-18T19:41+00:00"
     }
    ]
   }

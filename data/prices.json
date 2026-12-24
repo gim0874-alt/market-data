@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T22:07:30Z",
+  "updated_at": "2026-12-24T08:30:20Z",
   "ok": 8,
   "failed": 0,
   "prices": {
     "USDKRW": {
-      "price": 1337.544435,
-      "asof": "2026-12-23",
+      "price": 1338.187166,
+      "asof": "2026-12-24",
       "source": "er-api",
       "stale": false,
       "prev": null,
@@ -13,11 +13,11 @@
       "kind": "fx"
     },
     "RAM": {
-      "price": 4.795000076293945,
+      "price": 4.800000190734863,
       "asof": "2026-12-23",
       "source": "yahoo",
       "stale": false,
-      "prev": 5.090000152587891,
+      "prev": 4.659999847412109,
       "name": "Roundhill T-REX DRAM Daily 2X",
       "kind": "us"
     },
@@ -26,7 +26,7 @@
       "asof": "2026-12-23",
       "source": "yahoo",
       "stale": false,
-      "prev": 391.5400085449219,
+      "prev": 392.1600036621094,
       "name": "테슬라",
       "kind": "us"
     },
@@ -35,7 +35,7 @@
       "asof": "2026-12-23",
       "source": "yahoo",
       "stale": false,
-      "prev": 285.8699951171875,
+      "prev": 286.0199890136719,
       "name": "알파벳 C",
       "kind": "us"
     },
@@ -44,7 +44,7 @@
       "asof": "2026-12-23",
       "source": "yahoo",
       "stale": false,
-      "prev": 6.820000171661377,
+      "prev": 6.380000114440918,
       "name": "레드와이어",
       "kind": "us"
     },
@@ -53,22 +53,22 @@
       "asof": "2026-12-23",
       "source": "yahoo",
       "stale": false,
-      "prev": 36.22999954223633,
+      "prev": 32.70000076293945,
       "name": "아이온큐",
       "kind": "us"
     },
     "458730": {
-      "price": 14630.0,
-      "asof": "2026-12-23",
+      "price": 14710.0,
+      "asof": "2026-12-24",
       "source": "yahoo",
       "stale": false,
-      "prev": 14625.0,
+      "prev": 14630.0,
       "name": "TIGER 미국배당다우존스",
       "kind": "kr"
     },
     "0190C0": {
-      "price": 7420.0,
-      "asof": "2026-12-23",
+      "price": 7710.0,
+      "asof": "2026-12-24",
       "source": "yahoo",
       "stale": false,
       "prev": 7420.0,

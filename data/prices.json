@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:28:51Z",
+  "updated_at": "2026-12-29T22:05:00Z",
   "ok": 8,
   "failed": 0,
   "prices": {
@@ -13,47 +13,47 @@
       "kind": "fx"
     },
     "RAM": {
-      "price": 4.570000171661377,
-      "asof": "2026-12-28",
+      "price": 4.340000152587891,
+      "asof": "2026-12-29",
       "source": "yahoo",
       "stale": false,
-      "prev": 4.659999847412109,
+      "prev": 4.570000171661377,
       "name": "Roundhill T-REX DRAM Daily 2X",
       "kind": "us"
     },
     "TSLA": {
-      "price": 385.8299865722656,
-      "asof": "2026-12-28",
+      "price": 384.239990234375,
+      "asof": "2026-12-29",
       "source": "yahoo",
       "stale": false,
-      "prev": 393.5199890136719,
+      "prev": 385.8299865722656,
       "name": "테슬라",
       "kind": "us"
     },
     "GOOG": {
-      "price": 285.760009765625,
-      "asof": "2026-12-28",
+      "price": 281.75,
+      "asof": "2026-12-29",
       "source": "yahoo",
       "stale": false,
-      "prev": 289.20001220703125,
+      "prev": 285.760009765625,
       "name": "알파벳 C",
       "kind": "us"
     },
     "RDW": {
-      "price": 6.150000095367432,
-      "asof": "2026-12-28",
+      "price": 6.139999866485596,
+      "asof": "2026-12-29",
       "source": "yahoo",
       "stale": false,
-      "prev": 6.320000171661377,
+      "prev": 6.150000095367432,
       "name": "레드와이어",
       "kind": "us"
     },
     "IONQ": {
-      "price": 29.56999969482422,
-      "asof": "2026-12-28",
+      "price": 32.04999923706055,
+      "asof": "2026-12-29",
       "source": "yahoo",
       "stale": false,
-      "prev": 31.020000457763672,
+      "prev": 29.56999969482422,
       "name": "아이온큐",
       "kind": "us"
     },

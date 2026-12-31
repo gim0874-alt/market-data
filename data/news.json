@@ -1,129 +1,134 @@
 {
- "updated_at": "2026-12-31T08:26:39Z",
+ "updated_at": "2026-12-31T22:02:59Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2026-12-31T08:26Z",
+   "fetched": "2026-12-31T22:02Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2026-12-31T08:26Z",
+   "fetched": "2026-12-31T22:02Z",
    "news": [
     {
-     "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
-     "link": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem?.tsrc=rss",
-     "published": "2026-12-31T04:33+00:00"
+     "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+     "link": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html?.tsrc=rss",
+     "published": "2026-12-31T21:46+00:00"
     },
     {
-     "title": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
-     "link": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss",
-     "published": "2026-12-31T02:44+00:00"
+     "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+     "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss",
+     "published": "2026-12-31T20:26+00:00"
     },
     {
-     "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
-     "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
-     "published": "2026-12-31T00:37+00:00"
+     "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+     "link": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
+     "published": "2026-12-31T20:20+00:00"
     },
     {
-     "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
-     "link": "https://stocktwits.com/news-articles/markets/equity/longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/cNdzikoRaX2?.tsrc=rss",
-     "published": "2026-12-30T23:50+00:00"
+     "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
+     "link": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31?.tsrc=rss",
+     "published": "2026-12-31T20:05+00:00"
     },
     {
-     "title": "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models",
-     "link": "https://www.tikr.com/blog/bad-timing-for-tesla-its-door-handle-probe-now-covers-3-7-million-vehicles-across-5-models?ref=yahoofinance&tlnk=yf-261230-jcx6x7x9&.tsrc=rss",
-     "published": "2026-12-30T23:36+00:00"
+     "title": "Tesla debuts Optimus V3 in action",
+     "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
+     "published": "2026-12-31T19:05+00:00"
     },
     {
-     "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-     "link": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
-     "published": "2026-12-30T23:21+00:00"
+     "title": "Musk Calls Cybercab “a Gamechanger.” Gary Marcus’s No Highways and 50 MPH Cap Say It’s Still Early",
+     "link": "https://www.tikr.com/blog/musk-calls-cybercab-a-gamechanger-gary-marcuss-no-highways-and-50-mph-cap-say-its-still-early?ref=yahoofinance&tlnk=yf-261231-g632g7g7&.tsrc=rss",
+     "published": "2026-12-31T18:20+00:00"
     },
     {
-     "title": "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
-     "link": "https://www.tikr.com/blog/musk-sun-powered-ai-could-be-quadrillions-more-than-human-spacexs-valuation-rides-on-putting-it-in-orbit?ref=yahoofinance&tlnk=yf-261230-4wc282vf&.tsrc=rss",
-     "published": "2026-12-30T23:20+00:00"
+     "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It’s Not Tesla",
+     "link": "https://247wallst.com/investing/2026/12/31/tom-lee-has-a-new-favorite-magnificent-7-stock-for-2027-and-its-not-tesla/?.tsrc=rss",
+     "published": "2026-12-31T18:17+00:00"
     },
     {
-     "title": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html?.tsrc=rss",
-     "published": "2026-12-30T23:12+00:00"
+     "title": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html?.tsrc=rss",
+     "published": "2026-12-31T18:11+00:00"
     },
     {
-     "title": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-door-handle-safety-231216363.html?.tsrc=rss",
-     "published": "2026-12-30T23:12+00:00"
+     "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss",
+     "published": "2026-12-31T18:07+00:00"
     },
     {
-     "title": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/roundhill-ceo-delivers-blunt-warning-230719712.html?.tsrc=rss",
-     "published": "2026-12-30T23:07+00:00"
+     "title": "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
+     "link": "https://247wallst.com/investing/2026/12/31/the-road-ahead-for-uber-stock-looks-more-interesting-than-ever/?.tsrc=rss",
+     "published": "2026-12-31T18:04+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2026-12-31T08:26Z",
+   "fetched": "2026-12-31T22:02Z",
    "news": [
     {
-     "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
-     "link": "https://www.fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models/?.tsrc=rss",
-     "published": "2026-12-31T04:28+00:00"
+     "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
+     "link": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss",
+     "published": "2026-12-31T21:28+00:00"
     },
     {
-     "title": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
-     "link": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss",
-     "published": "2026-12-31T04:18+00:00"
+     "title": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html?.tsrc=rss",
+     "published": "2026-12-31T21:07+00:00"
     },
     {
-     "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html?.tsrc=rss",
-     "published": "2026-12-31T04:06+00:00"
+     "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+     "link": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
+     "published": "2026-12-31T20:20+00:00"
     },
     {
-     "title": "Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html?.tsrc=rss",
-     "published": "2026-12-31T04:04+00:00"
+     "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?",
+     "link": "https://finance.yahoo.com/technology/ai/articles/driving-palo-alto-networks-panw-200911996.html?.tsrc=rss",
+     "published": "2026-12-31T20:09+00:00"
     },
     {
-     "title": "SentinelOne (S) Smashes Record Ahead of 2027",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-smashes-record-ahead-2027-035551782.html?.tsrc=rss",
-     "published": "2026-12-31T03:55+00:00"
+     "title": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html?.tsrc=rss",
+     "published": "2026-12-31T20:07+00:00"
     },
     {
-     "title": "Why BlackBerry (BB) Just Hit a New High Ahead of 2027",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-blackberry-bb-just-hit-034832598.html?.tsrc=rss",
-     "published": "2026-12-31T03:48+00:00"
+     "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
+     "link": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31?.tsrc=rss",
+     "published": "2026-12-31T20:05+00:00"
     },
     {
-     "title": "AvePoint (AVPT) Just Surged to All-Time High Ahead of 2027. Here’s Why",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/avepoint-avpt-just-surged-time-034629095.html?.tsrc=rss",
-     "published": "2026-12-31T03:46+00:00"
+     "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-194944330.html?.tsrc=rss",
+     "published": "2026-12-31T19:49+00:00"
     },
     {
-     "title": "Hackers Are Coming for AI’s Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft",
-     "link": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss",
-     "published": "2026-12-31T03:27+00:00"
+     "title": "What Moved BlackBerry Stock On Wednesday?",
+     "link": "https://www.trefis.com/stock/bb/articles/640807/what-moved-blackberry-stock-on-wednesday/2026-12-31?.tsrc=rss",
+     "published": "2026-12-31T19:25+00:00"
     },
     {
-     "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
-     "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies?.tsrc=rss",
-     "published": "2026-12-31T02:17+00:00"
+     "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+     "link": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss",
+     "published": "2026-12-31T19:09+00:00"
     },
     {
-     "title": "Why AI hardware wins or loses before customers ever use it",
-     "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
-     "published": "2026-12-31T02:03+00:00"
+     "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+     "link": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+     "published": "2026-12-31T19:02+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2026-12-31T08:26Z",
+   "fetched": "2026-12-31T22:02Z",
    "news": [
+    {
+     "title": "Can Redwire's ESA Selection Expand Its In-Orbit Servicing Business?",
+     "link": "https://finance.yahoo.com/technology/articles/redwires-esa-selection-expand-orbit-113300041.html?.tsrc=rss",
+     "published": "2026-12-31T11:33+00:00"
+    },
     {
      "title": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS",
      "link": "https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1?.tsrc=rss",
@@ -168,18 +173,43 @@
      "title": "Navient Stock Faces Its First Test Monday After an Extortion Group’s 48-Hour Ultimatum",
      "link": "https://247wallst.com/investing/2026/12/25/navient-stock-faces-its-first-test-monday-after-an-extortion-groups-48-hour-ultimatum/?.tsrc=rss",
      "published": "2026-12-25T17:27+00:00"
-    },
-    {
-     "title": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
-     "link": "https://www.trefis.com/stock/lmt/articles/638318/own-rocket-lab-it-doesn-t-trade-like-lockheed/2026-12-24?.tsrc=rss",
-     "published": "2026-12-24T17:05+00:00"
     }
    ]
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2026-12-31T08:26Z",
+   "fetched": "2026-12-31T22:02Z",
    "news": [
+    {
+     "title": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html?.tsrc=rss",
+     "published": "2026-12-31T20:07+00:00"
+    },
+    {
+     "title": "D-Wave Quantum Is Down 5% Today and 68% in 2026 as Quantum Stocks Cool. What Will It Take to Get QBTS Stock Back to $10?",
+     "link": "https://247wallst.com/investing/2026/12/31/d-wave-quantum-is-down-5-today-and-68-in-2026-as-quantum-stocks-cool-what-will-it-take-to-get-qbts-stock-back-to-10/?.tsrc=rss",
+     "published": "2026-12-31T16:52+00:00"
+    },
+    {
+     "title": "Prediction: IonQ’s $1.2 Billion Backlog Could Change Its Growth Story",
+     "link": "https://247wallst.com/investing/2026/12/31/prediction-ionqs-1-2-billion-backlog-could-change-its-growth-story/?.tsrc=rss",
+     "published": "2026-12-31T16:03+00:00"
+    },
+    {
+     "title": "Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Before Investing",
+     "link": "https://247wallst.com/investing/2026/12/31/rigetti-just-delivered-indias-largest-operational-quantum-computer-heres-the-8-4-million-question-before-investing/?.tsrc=rss",
+     "published": "2026-12-31T14:03+00:00"
+    },
+    {
+     "title": "Is IonQ (IONQ) a Buy as Wall Street Analysts Look Optimistic?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-ionq-buy-wall-street-133003783.html?.tsrc=rss",
+     "published": "2026-12-31T13:30+00:00"
+    },
+    {
+     "title": "How Quantum Index Inclusion Will Impact D Wave Quantum Stock Investors",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/quantum-index-inclusion-impact-d-080647634.html?.tsrc=rss",
+     "published": "2026-12-31T08:06+00:00"
+    },
     {
      "title": "IonQ Inc. (IONQ) is Suddenly Surging. Here’s Why",
      "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-inc-ionq-suddenly-surging-035945399.html?.tsrc=rss",
@@ -191,44 +221,14 @@
      "published": "2026-12-31T02:03+00:00"
     },
     {
+     "title": "IonQ Has Fallen 27% This Year. What Will It Take to Get Back to $44?",
+     "link": "https://www.tikr.com/blog/ionq-has-fallen-27-this-year-what-will-it-take-to-get-back-to-44?ref=yahoofinance&tlnk=yf-261231-mhjm8wjf&.tsrc=rss",
+     "published": "2026-12-31T00:50+00:00"
+    },
+    {
      "title": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
      "link": "https://www.fool.com/investing/2026/12/30/rigetti-computing-vs-ionq-which-is-the-better-quantum-computing-stock-to-own-for-the-next-5-years/?.tsrc=rss",
      "published": "2026-12-30T22:57+00:00"
-    },
-    {
-     "title": "Stock Market Today, Dec. 30: IonQ Rises, Defying the Broader Market's Decline",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-ionq-rises-defying-the-broader-market-s-decline/?.tsrc=rss",
-     "published": "2026-12-30T22:12+00:00"
-    },
-    {
-     "title": "IonQ Owners' Bigger Cost Is New Shares",
-     "link": "https://www.trefis.com/stock/ionq/articles/640255/ionq-owners-bigger-cost-is-new-shares/2026-12-30?.tsrc=rss",
-     "published": "2026-12-30T21:24+00:00"
-    },
-    {
-     "title": "IonQ valuation and catalysts: quantum growth priced at 29x forward sales",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-valuation-catalysts-quantum-growth-210752791.html?.tsrc=rss",
-     "published": "2026-12-30T21:07+00:00"
-    },
-    {
-     "title": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-sentiment-fundamentals-210752741.html?.tsrc=rss",
-     "published": "2026-12-30T21:07+00:00"
-    },
-    {
-     "title": "EigenQ Soars 26% in Second Day After SPAC Merger as CEO Pitches Quantum-Safe Security on CNBC",
-     "link": "https://www.tikr.com/blog/eigenq-soars-26-in-second-day-after-spac-merger-as-ceo-pitches-quantum-safe-security-on-cnbc?ref=yahoofinance&tlnk=yf-261230-cqpj8qp3&.tsrc=rss",
-     "published": "2026-12-30T20:43+00:00"
-    },
-    {
-     "title": "What Changed For Rigetti Stock, And What Did Not?",
-     "link": "https://www.trefis.com/stock/rgti/articles/640167/what-changed-for-rigetti-stock-and-what-did-not/2026-12-30?.tsrc=rss",
-     "published": "2026-12-30T20:11+00:00"
-    },
-    {
-     "title": "‘An Important Operational Milestone,’ Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despite Delivering India’s Largest Quantum Computer",
-     "link": "https://247wallst.com/investing/2026/12/30/an-important-operational-milestone-says-rigetti-ceo-subodh-kulkarni-the-quantum-stock-has-lost-53-this-year-despite-delivering-indias-largest-quantum-computer/?.tsrc=rss",
-     "published": "2026-12-30T15:04+00:00"
     }
    ]
   }

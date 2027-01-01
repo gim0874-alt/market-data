@@ -1,128 +1,128 @@
 {
- "updated_at": "2027-01-01T08:25:55Z",
+ "updated_at": "2027-01-01T22:00:41Z",
  "ok": 5,
  "failed": 0,
  "items": {
   "RAM": {
    "name": "Roundhill T-REX DRAM Daily 2X",
-   "fetched": "2027-01-01T08:25Z",
+   "fetched": "2027-01-01T22:00Z",
    "news": []
   },
   "TSLA": {
    "name": "테슬라",
-   "fetched": "2027-01-01T08:25Z",
+   "fetched": "2027-01-01T22:00Z",
    "news": [
     {
-     "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
-     "link": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
-     "published": "2027-01-01T05:08+00:00"
+     "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+     "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
+     "published": "2027-01-01T19:15+00:00"
     },
     {
-     "title": "China just handed Tesla a battery problem",
-     "link": "https://www.thestreet.com/automotive/china-just-handed-tesla-a-battery-problem?.tsrc=rss",
-     "published": "2027-01-01T04:07+00:00"
+     "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+     "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "published": "2027-01-01T19:08+00:00"
     },
     {
-     "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
-     "link": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027?.tsrc=rss",
-     "published": "2027-01-01T00:30+00:00"
+     "title": "Tesla faces a looming test that could redefine its future",
+     "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test?.tsrc=rss",
+     "published": "2027-01-01T19:03+00:00"
     },
     {
-     "title": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
-     "link": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html?.tsrc=rss",
-     "published": "2026-12-31T22:22+00:00"
+     "title": "Robots Will Have “10 Times the Memory” of Today’s Self-Driving Cars, Says Micron’s CEO. That’s Micron’s Next Wave",
+     "link": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7&.tsrc=rss",
+     "published": "2027-01-01T17:56+00:00"
     },
     {
-     "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-     "link": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html?.tsrc=rss",
-     "published": "2026-12-31T21:46+00:00"
+     "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
+     "link": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/?.tsrc=rss",
+     "published": "2027-01-01T17:50+00:00"
     },
     {
-     "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
-     "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss",
-     "published": "2026-12-31T20:26+00:00"
+     "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
+     "link": "https://www.tikr.com/blog/rivian-lost-35-in-2026-now-its-q4-deliveries-have-to-beat-a-record-by-31?ref=yahoofinance&tlnk=yf-270101-4x683499&.tsrc=rss",
+     "published": "2027-01-01T16:42+00:00"
     },
     {
-     "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
-     "link": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
-     "published": "2026-12-31T20:20+00:00"
+     "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+     "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
+     "published": "2027-01-01T16:35+00:00"
     },
     {
-     "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-     "link": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31?.tsrc=rss",
-     "published": "2026-12-31T20:05+00:00"
+     "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+     "link": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss",
+     "published": "2027-01-01T16:20+00:00"
     },
     {
-     "title": "Lucid Has Its Challenges, But LCID Stock Looks Too Cheap to Ignore Now",
-     "link": "https://www.barchart.com/story/news/9497876/lucid-has-its-challenges-but-lcid-stock-looks-too-cheap-to-ignore-now?.tsrc=rss",
-     "published": "2026-12-31T19:25+00:00"
+     "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027’s First Test",
+     "link": "https://www.tikr.com/blog/lucid-lost-75-in-2026-its-q4-delivery-report-is-2027s-first-test?ref=yahoofinance&tlnk=yf-270101-wg32rj47&.tsrc=rss",
+     "published": "2027-01-01T16:08+00:00"
     },
     {
-     "title": "Tesla debuts Optimus V3 in action",
-     "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
-     "published": "2026-12-31T19:05+00:00"
+     "title": "Tesla's European Comeback Could Get Another Boost",
+     "link": "https://www.fool.com/investing/2027/01/01/tesla-s-european-comeback-could-get-another-boost/?.tsrc=rss",
+     "published": "2027-01-01T16:05+00:00"
     }
    ]
   },
   "GOOG": {
    "name": "알파벳 C",
-   "fetched": "2027-01-01T08:25Z",
+   "fetched": "2027-01-01T22:00Z",
    "news": [
     {
-     "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
-     "published": "2027-01-01T02:30+00:00"
+     "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+     "link": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/?.tsrc=rss",
+     "published": "2027-01-01T20:32+00:00"
     },
     {
-     "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
-     "link": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027?.tsrc=rss",
-     "published": "2027-01-01T00:30+00:00"
+     "title": "Gemini Predicts Where Solana Could Be by the End of January",
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
+     "published": "2027-01-01T19:46+00:00"
     },
     {
-     "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
-     "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
-     "published": "2027-01-01T00:20+00:00"
+     "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+     "link": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/?.tsrc=rss",
+     "published": "2027-01-01T19:20+00:00"
     },
     {
-     "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-     "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
-     "published": "2027-01-01T00:05+00:00"
+     "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+     "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
+     "published": "2027-01-01T19:15+00:00"
     },
     {
-     "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
-     "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
-     "published": "2026-12-31T22:59+00:00"
+     "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+     "link": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+     "published": "2027-01-01T18:40+00:00"
     },
     {
-     "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-     "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
-     "published": "2026-12-31T22:36+00:00"
+     "title": "Billionaire Chris Hohn Has $4.9 Billion Invested in These 2 Railroad Stocks, More Than His Entire Google Stake",
+     "link": "https://247wallst.com/investing/2027/01/01/billionaire-chris-hohn-has-4-9-billion-invested-in-these-2-railroad-stocks-more-than-his-entire-google-stake/?.tsrc=rss",
+     "published": "2027-01-01T18:27+00:00"
     },
     {
-     "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-     "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-     "published": "2026-12-31T22:36+00:00"
+     "title": "Is Alphabet (GOOGL) Facing A Turning Point After Its $1 Billion AI Settlement?",
+     "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-facing-turning-point-180727637.html?.tsrc=rss",
+     "published": "2027-01-01T18:07+00:00"
     },
     {
-     "title": "Anthropic's privacy problem just hit Wall Street",
-     "link": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
-     "published": "2026-12-31T22:07+00:00"
+     "title": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
+     "link": "https://247wallst.com/investing/2027/01/01/billionaire-bill-ackman-warns-of-a-massive-cybersecurity-threat-and-these-2-stocks-could-benefit/?.tsrc=rss",
+     "published": "2027-01-01T17:07+00:00"
     },
     {
-     "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
-     "link": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss",
-     "published": "2026-12-31T21:28+00:00"
+     "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
+     "link": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/?.tsrc=rss",
+     "published": "2027-01-01T16:35+00:00"
     },
     {
-     "title": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html?.tsrc=rss",
-     "published": "2026-12-31T21:07+00:00"
+     "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+     "link": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm&.tsrc=rss",
+     "published": "2027-01-01T15:36+00:00"
     }
    ]
   },
   "RDW": {
    "name": "레드와이어",
-   "fetched": "2027-01-01T08:25Z",
+   "fetched": "2027-01-01T22:00Z",
    "news": [
     {
      "title": "Can Redwire's ESA Selection Expand Its In-Orbit Servicing Business?",
@@ -178,12 +178,32 @@
   },
   "IONQ": {
    "name": "아이온큐",
-   "fetched": "2027-01-01T08:25Z",
+   "fetched": "2027-01-01T22:00Z",
    "news": [
+    {
+     "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+     "link": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
+     "published": "2027-01-01T21:35+00:00"
+    },
+    {
+     "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+     "link": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
+     "published": "2027-01-01T19:50+00:00"
+    },
+    {
+     "title": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
+     "link": "https://www.fool.com/investing/2027/01/01/3-quantum-computing-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
+     "published": "2027-01-01T17:20+00:00"
+    },
     {
      "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
      "link": "https://www.fool.com/investing/2027/01/01/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-instead/?.tsrc=rss",
      "published": "2027-01-01T05:20+00:00"
+    },
+    {
+     "title": "D-Wave Quantum Is Down 74% From Its January High. What Will It Take to Get Back to $32?",
+     "link": "https://www.tikr.com/blog/d-wave-quantum-is-down-74-from-its-january-high-what-will-it-take-to-get-back-to-32?ref=yahoofinance&tlnk=yf-270101-gf9hmvf5&.tsrc=rss",
+     "published": "2027-01-01T04:31+00:00"
     },
     {
      "title": "Here's Why IonQ, Inc. (IONQ) Fell More Than Broader Market",
@@ -209,26 +229,6 @@
      "title": "Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Before Investing",
      "link": "https://247wallst.com/investing/2026/12/31/rigetti-just-delivered-indias-largest-operational-quantum-computer-heres-the-8-4-million-question-before-investing/?.tsrc=rss",
      "published": "2026-12-31T14:03+00:00"
-    },
-    {
-     "title": "Is IonQ (IONQ) a Buy as Wall Street Analysts Look Optimistic?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-ionq-buy-wall-street-133003783.html?.tsrc=rss",
-     "published": "2026-12-31T13:30+00:00"
-    },
-    {
-     "title": "How Quantum Index Inclusion Will Impact D Wave Quantum Stock Investors",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/quantum-index-inclusion-impact-d-080647634.html?.tsrc=rss",
-     "published": "2026-12-31T08:06+00:00"
-    },
-    {
-     "title": "IonQ Inc. (IONQ) is Suddenly Surging. Here’s Why",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-inc-ionq-suddenly-surging-035945399.html?.tsrc=rss",
-     "published": "2026-12-31T03:59+00:00"
-    },
-    {
-     "title": "New Nasdaq quantum stock tops $2 billion despite generating no revenue",
-     "link": "https://www.thestreet.com/latest-news/new-nasdaq-quantum-stock-eigenq-tops-2-billion-despite-generating-no-revenue?.tsrc=rss",
-     "published": "2026-12-31T02:03+00:00"
     }
    ]
   }

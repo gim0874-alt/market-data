@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T22:02:53Z",
+  "updated_at": "2027-01-01T08:25:49Z",
   "ok": 8,
   "failed": 0,
   "prices": {
     "USDKRW": {
-      "price": 1333.88472,
-      "asof": "2026-12-31",
+      "price": 1329.66746,
+      "asof": "2027-01-01",
       "source": "er-api",
       "stale": false,
       "prev": null,
@@ -13,7 +13,7 @@
       "kind": "fx"
     },
     "RAM": {
-      "price": 4.114999771118164,
+      "price": 4.119999885559082,
       "asof": "2026-12-31",
       "source": "yahoo",
       "stale": false,
